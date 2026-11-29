@@ -635,3 +635,7 @@ Append-only. Never edit past entries.
 
 ## 2026-11-27 — Finite until clauses
 - Adopted *ʿad an* plus a finite clause for “until,” including the prerequisite reading “unless” under negation. Documented the construction in Morphosyntax and the *ʿad* entry and finalized its use in al-Bukhārī 13.
+
+
+## 2026-11-28 — todoideas.md trimmed
+- User confirmed Genesis 1:3 is done (it has been in Tanakh.md since 2026-11-19). Removed it from the "do first" suggestion in todoideas.md; the file's item 1 was already gone (checked git: never present in any committed version — it was cut before the first backup that contains the file). Remaining first-pass suggestion: Exodus 20:13–15 and Psalm 23.

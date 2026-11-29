@@ -17,7 +17,7 @@ Prophets and Writings, if you want to go past the Torah:
 - Proverbs 1:7, "the fear of the Lord is the beginning of wisdom". It parallels the Qur'anic taqwā.
 - Psalm 1:1, the blessed man. It has an easy sentence structure.
 
-My suggestion: do Genesis 1:3, Exodus 20:13–15 and Psalm 23 first.
+My suggestion: do Exodus 20:13–15 and Psalm 23 first. (Genesis 1:3 is done.)
 - Exodus 20:13–15 are very short, and the commandments exercise the negative imperative (lo plus the verb).
 - Psalm 23 is the most widely recognized text across all three faiths, and it tests the poetic register.
 - For the vocabulary stress test: add Psalm 1:1 and Genesis 22:2 to see how many gaps MS has left.
