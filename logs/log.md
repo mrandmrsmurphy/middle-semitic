@@ -639,3 +639,27 @@ Append-only. Never edit past entries.
 
 ## 2026-11-28 — todoideas.md trimmed
 - User confirmed Genesis 1:3 is done (it has been in Tanakh.md since 2026-11-19). Removed it from the "do first" suggestion in todoideas.md; the file's item 1 was already gone (checked git: never present in any committed version — it was cut before the first backup that contains the file). Remaining first-pass suggestion: Exodus 20:13–15 and Psalm 23.
+
+
+## 2026-11-28 — Genesis 2:7
+- Added Genesis 2:7 to Tanakh.md with Peshitta text from peshitta.eu and the Van Dyke Arabic verified from the getBible API (previous Genesis/Exodus Arabic lines remain from memory).
+- User rulings: "form" = ܓܒܠ *gabal* on new root ܓ-ܒ-ܠ (Aramaic ܓܒܠ + Arabic جَبَلَ, 2 branches, over Hebrew Y-Ṣ-R; Mishnaic גּוֹבְלִין "knead" is the same root per Jastrow); "ground" = existing ܐܪܨܐ *arṣâ* (no ܐܕܡܬܐ coinage; pun not kept); "life" = the stative+abstract family on new root ܚ-ܝ-ܝ.
+- Coined: verb ܓܒܠ *gabal* (stem paradigms script; stems G/Gp/D/Dp/tD are my proposal pending the user's OK, C/Cp absent); stative ܚܝܝ *ḥayîy* "to be alive, to live"; adjective ܚܝܝܐ *ḥayîyâ* "alive, living"; abstract ܚܝܝܘܬܐ *ḥayîyûtâ* "life"; noun *našmâtâ* "breath" on ܢ-ܣ-ܡ (chart spelling of N-Š-M, PS *š → ܣ). Root pages ܓ-ܒ-ܠ, ܚ-ܝ-ܝ, ܢ-ܣ-ܡ created.
+- Verse: *wa-gabal adônî êlhâ hal admâ ʿaprâ min hal arṣâ, wa-nafaḥ pi-ʾânpîhû našmâtâ dal ḥayîyûtâ, wa-hô hal admâ li-napsâ ḥayîyâtâ*. Notables: "into his nostrils" is the dual of ܐܢܦܐ + 3ms suffix on the clitic *pi-*; "became" is existence particle ܗܘ (Arabic has real *ṣāra* "become"); napsâ is crypto-feminine so the adjective is feminine *ḥayîyâtâ*.
+- Tooling note: build_ms_stem_paradigms.py asserts on roots with weak C2+C3 (ܚ-ܝ-ܝ), so the ḥayîy family is hand-built on the ܩܢܝܐ / ܨܥܝܪܐ / ܒܗܝܪܘܬܐ models; extending the generator is open.
+- Open: derived stems of ܚܝܝ (Hebrew D "keep alive", Arabic IV "enliven" point to D/C later); našmâtâ Ugaritic not checked; todoideas.md suggestion line updated (Genesis 1:3 was already done).
+
+
+## 2026-11-28 — Quran 32:7 (creation from clay)
+- Correction: ܛܝܢܐ *ṭînâ* "clay" (root ܛ-ܝ-ܢ) has been in the lexicon since 2026-10-28; the 2026-11-28 chat claim that MS had no clay word was wrong (a gloss grep had missed list-form YAML values). No new coinage was needed for "the mud".
+- Added Quran 32:7 to Quran.md (new "## As-Sajda" section before Al-Anbiyāʾ), Uthmani Arabic verified from alquran.cloud. Draft: *lîd ḥîssan kôl lîd paʿalhû, wa-šabdâ lapʿal dal admâ min ṭînâ*.
+- User rulings: كُلَّ شَيْءٍ = *kôl lîd* "all that" (restructure; no "thing" noun coined); خَلْقَ = G infinitive *lapʿal* + *dal* genitive; بَدَأَ = C stem *šabdâ* "initiate" of ܒܕܐ (G gloss "invent, originate" left unchanged).
+- خَلَقَهُ = ܦܥܠ *paʿalhû* per the 20:55 precedent (barâ stays ex nihilo; man is made from clay). أحسن = D *ḥîssan* of ܚܣܝܢ (approved stems).
+- Open: the remaining clay verses if the user wants the set — 38:71-72, 15:26, 3:59; a "thing" noun remains uncoined.
+
+
+## 2026-11-28 — Quran 38:71 (creating a mortal from clay)
+- Added Quran 38:71 to Quran.md (new "## Ṣād" section after As-Sajda), Uthmani text verified from alquran.cloud. Draft: *mêtê âmar rabbâkâ li-malâkîn: anâ ʾapʿal bašrâ min ṭînâ*.
+- User ruling: بَشَر "a mortal" = extended ܒܫܪܐ *bašrâ* (flesh, skin; a mortal) — the Arabic branch's own extension of B-Š-R, with the drift documented in the entry's Notes row; Latin row got stress marks (ˈbaš.râ) as an edited entry.
+- Unflagged choices: خَالِقٌ = plain non-past 1sg *ʾapʿal* (no future particle ruling; Arabic participle of imminent act); الْمَلَائِكَة = regular plural *malâkîn*; single *anâ* for إِنِّي per 20:12/20:14.
+- Flagged forward: 38:72 needs an MS ruling on رُوح "spirit" when drafted; its proportioning clause completes the Genesis 2:7 parallel.

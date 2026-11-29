@@ -125,6 +125,60 @@ The feminine suffix refers to the earth (*arṣâ*), named in [20:53](https://qu
 
 Genesis 3:19 also speaks of returning to the ground. The Hebrew has שׁוּב “return,” the cognate of the MS verb *šôb*. The Syriac uses ܗܦܟ “return” and refers to the earth with ܡܢܗ̇ “from it,” corresponding to Quranic *minhā* and MS *minhâ*. [Hebrew Genesis 3:19](https://www.sefaria.org/Genesis.3.19) · [Syriac Genesis 3:19](https://www.peshitta.eu/ot/genesis/3.html)
 
+## As-Sajda
+
+### Quran 32:7
+
+ٱلَّذِىٓ أَحْسَنَ كُلَّ شَىْءٍ خَلَقَهُۥ ۖ وَبَدَأَ خَلْقَ ٱلْإِنسَٰنِ مِن طِينٍۢ
+
+*Who made beautiful everything He created, and began the creation of man from clay.* [Arabic text](https://quran.com/sajdah/7) · [Word-by-word analysis](https://corpus.quran.com/wordbyword.jsp?chapter=32&verse=7)
+
+**Middle Semitic draft:** ܠܝܕ ܚܝܣܢ ܟܘܠ ܠܝܕ ܦܥܠܗܘ، ܘܫܒܕܐ ܠܦܥܠ ܕܠ ܐܕܡܐ ܡܢ ܛܝܢܐ
+
+*lîd ḥîssan kôl lîd paʿalhû, wa-šabdâ lapʿal dal admâ min ṭînâ*
+
+The verse opens with a bare *lîd*, its head the God of [32:2](https://quran.com/sajdah/2); MS relatives are invariant. *Ḥîssan* is the D stem of the stative ܚܣܝܢ, carrying the causative sense of Arabic Form IV أَحْسَنَ. *Kôl lîd paʿalhû* renders "everything He created" as "all that he made" — MS has no noun "thing" (user ruling: restructure, no coinage). As at [[Quran 20:55]], خَلَقَ is ܦܥܠ *paʿal* "make": ܒܪܐ *barâ* is reserved for creation ex nihilo, and here man is made from clay. *Wa-šabdâ* is the C stem of ܒܕܐ *badâ* "bring into being, initiate", the user's choice for "began" (G is "invent, originate"). *Lapʿal dal admâ* is the G infinitive of ܦܥܠ as a verbal noun with the *dal* genitive for خَلْقَ (user ruling for this verse). *Hal admâ* is the generic human, as in [[Tanakh#Genesis 1:27]]; *min ṭînâ* "from clay" uses the existing clay word — contrast [[Tanakh#Genesis 2:7]], where MS follows the Hebrew and has "dust" (ܥܦܪܐ *ʿaprâ*).
+
+| Arabic | Meaning in the verse | Middle Semitic |
+| --- | --- | --- |
+| ٱلَّذِى *alladhī* | who | [[Lexicon/ܠܝܕ\|ܠܝܕ]] *lîd* |
+| أَحْسَنَ *aḥsana* | he made beautiful | [[Lexicon/ܚܣܝܢ\|ܚܣܝܢ]] D past 3m *ḥîssan* |
+| كُلَّ شَىْءٍ *kulla shayʾin* | everything | [[Lexicon/ܟܘܠ\|ܟܘܠ]] *kôl* + *lîd* |
+| خَلَقَهُۥ *khalaqahu* | he created it | [[Lexicon/ܦܥܠ\|ܦܥܠ]] G past 3m *paʿal* + [[Lexicon/-ܗܘ\|-ܗܘ]] *-hû* = *paʿalhû* |
+| وَبَدَأَ *wa-badaʾa* | and he began | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܒܕܐ\|ܒܕܐ]] C past 3m *šabdâ* |
+| خَلْقَ *khalaqa* | the creation of | [[Lexicon/ܦܥܠ\|ܦܥܠ]] G infinitive *lapʿal* + [[Lexicon/ܕܠ\|ܕܠ]] *dal* |
+| ٱلْإِنسَٰنِ *l-insāni* | man | [[Lexicon/ܗܠ\|ܗܠ]] *hal* + [[Lexicon/ܐܕܡܐ\|ܐܕܡܐ]] *admâ* |
+| مِن طِينٍ *min ṭīnin* | from clay | [[Lexicon/ܡܢ\|ܡܢ]] *min* + [[Lexicon/ܛܝܢܐ\|ܛܝܢܐ]] *ṭînâ* |
+
+Genesis 2:7 is the biblical parallel: Hebrew וַיִּיצֶר…עָפָר "formed…from dust", Peshitta ܘܓܒܠ…ܥܦܪܐ with ܡܢ ܐܳܕܰܡܬܳܐ "from the ground", where the Quran has طِين "clay". [Genesis 2:7](https://www.sefaria.org/Genesis.2.7) · [Syriac Genesis 2:7](https://www.peshitta.eu/ot/genesis/2.html)
+
+## Ṣād
+
+### Quran 38:71
+
+إِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى خَٰلِقٌۢ بَشَرًۭا مِّن طِينٍۢ
+
+*When your Lord said to the angels: "Indeed I am creating a mortal from clay."* [Arabic text](https://quran.com/sad/71) · [Word-by-word analysis](https://corpus.quran.com/wordbyword.jsp?chapter=38&verse=71)
+
+**Middle Semitic draft:** ܡܝܬܝ ܐܡܪ ܪܒܐܟܐ ܠܡܠܐܟܝܢ: ܐܢܐ ܐܦܥܠ ܒܫܪܐ ܡܢ ܛܝܢܐ
+
+*mêtê âmar rabbâkâ li-malâkîn: anâ ʾapʿal bašrâ min ṭînâ*
+
+*Mêtê* opens the temporal clause, as at [[Quran 20:11]]. *Li-malâkîn* is the regular MS plural for the Arabic broken plural الْمَلَائِكَة. A single *anâ* carries the emphatic Arabic إِنِّي, as at 20:12 and 20:14. *ʾApʿal* is the plain non-past 1sg of ܦܥܠ *paʿal*: MS has no future particle, and the non-past covers the imminent act that Arabic voices with the participle خَالِقٌ. Direct speech has no introducer, per the ruling. *Bašrâ* renders بَشَر "a mortal" with the Arabic branch's own extension of the flesh-word (user ruling; see [[Lexicon/ܒܫܪܐ|ܒܫܪܐ]]). *Min ṭînâ* "from clay" is as at [[Quran 32:7]].
+
+| Arabic | Meaning in the verse | Middle Semitic |
+| --- | --- | --- |
+| إِذْ *idh* | when | [[Lexicon/ܡܝܬܝ\|ܡܝܬܝ]] *mêtê* |
+| قَالَ *qāla* | he said | [[Lexicon/ܐܡܪ\|ܐܡܪ]] G past 3m *âmar* |
+| رَبُّكَ *rabbuka* | your Lord | [[Lexicon/ܪܒܐ\|ܪܒܐ]] *rabbâ* + [[Lexicon/-ܟܐ\|-ܟܐ]] *-kâ* = *rabbâkâ* |
+| لِلْمَلَائِكَةِ *li-l-malāʾikati* | to the angels | [[Lexicon/ܠ-\|ܠ-]] *li-* + [[Lexicon/ܡܠܐܟܐ\|ܡܠܐܟܐ]] plural *malâkîn* |
+| إِنِّي *innī* | indeed I | [[Lexicon/ܐܢܐ\|ܐܢܐ]] *anâ* |
+| خَالِقٌ *khāliqun* | I am creating | [[Lexicon/ܦܥܠ\|ܦܥܠ]] G non-past 1sg *ʾapʿal* |
+| بَشَرًا *basharan* | a mortal | [[Lexicon/ܒܫܪܐ\|ܒܫܪܐ]] *bašrâ* |
+| مِّن طِينٍ *min ṭīnin* | from clay | [[Lexicon/ܡܢ\|ܡܢ]] *min* + [[Lexicon/ܛܝܢܐ\|ܛܝܢܐ]] *ṭînâ* |
+
+The next verse, [38:72](https://quran.com/sad/72), completes the parallel with [[Tanakh#Genesis 2:7]]: فَإِذَا سَوَّيْتُهُ وَنَفَخْتُ فِيهِ مِن رُّوحِي "when I have proportioned him and breathed into him of My spirit" — the proportioning and the divine breath, clay where Genesis has dust. رُوح "spirit" will need an MS ruling when 38:72 is drafted.
+
 ## Al-Anbiyāʾ
 
 ### Quran 21:105

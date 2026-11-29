@@ -136,6 +136,41 @@ Every word is an existing MS entry. "Creeps" is ܪܡܫ, the swarming creep of He
 | הָרֹמֶשֶׂת 'that creeps' | يَدِبُّ | ܕܪܚܫܐ | [[Lexicon/ܠܝܕ\|ܠܝܕ]] *lîd* + [[Lexicon/ܪܡܫ\|ܪܡܫ]] non-past *yarmaš* |
 | עַל־הָאָרֶץ 'on the earth' | عَلَى ٱلْأَرْضِ | ܥܠ ܐܪܥܐ | [[Lexicon/ܥܠ-\|ܥܠ-]] *ʿal* + *hal* + *arṣâ* |
 
+### Genesis 2:7
+
+וַיִּיצֶר יְהוָה אֱלֹהִים אֶת־הָאָדָם עָפָר מִן־הָאֲדָמָה וַיִּפַּח בְּאַפָּיו נִשְׁמַת חַיִּים וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה
+
+*Then the LORD God formed man, dust from the ground, and breathed into his nostrils the breath of life; and the man became a living being.*
+
+**Middle Semitic:** ܘܓܒܠ ܐܕܘܢܝ ܐܝܠܗܐ ܗܠ ܐܕܡܐ ܥܦܪܐ ܡܢ ܗܠ ܐܪܨܐ، ܘܢܦܚ ܦܐܢܦܝܗܘ ܢܣܡܬܐ ܕܠ ܚܝܝܘܬܐ، ܘܗܘ ܗܠ ܐܕܡܐ ܠܢܦܣܐ ܚܝܝܬܐ
+
+*wa-gabal adônî êlhâ hal admâ ʿaprâ min hal arṣâ, wa-nafaḥ pi-ʾânpîhû našmâtâ dal ḥayîyûtâ, wa-hô hal admâ li-napsâ ḥayîyâtâ*
+
+**Aramaic (Syriac Peshitta):** ܘܓܒܠ ܡܪܝܐ ܐܠܗܐ ܠܐܕܡ ܥܦܪܐ ܡܢ ܐܕܡܬܐ ܘܢܦܚ ܒܐܦܘܗܝ ܢܫܡܬܐ ܕܚܝܐ ܘܗܘܐ ܐܕܡ ܠܢܦܫ ܚܝܐ ([peshitta.eu](https://www.peshitta.eu/ot/genesis/2.html), vowel points removed)
+
+*wa-ḡbal maryā alāhā l-āḏām ʿeprā men āḏamṯā, wa-np̄aḥ b-ʾap̄āwhi nəšamṯā ḏ-ḥayyê, wa-hwā āḏām la-np̄eš ḥayyā* (approximate transliteration)
+
+**Arabic (Smith–Van Dyck):** وَجَبَلَ ٱلرَّبُّ ٱلْإِلَٰهُ آدَمَ تُرَابًا مِنَ ٱلْأَرْضِ، وَنَفَخَ فِي أَنْفِهِ نَسَمَةَ حَيَاةٍ. فَصَارَ آدَمُ نَفْسًا حَيَّةً ([getBible](https://api.getbible.net/v2/arabicsv/1/2.json))
+
+*wa-jabala r-rabbu l-ilāhu ādama turāban mina l-arḍi, wa-nafakha fī ʾanfihi nasamata ḥayātin, fa-ṣāra ādamu nafsan ḥayyatan*
+
+"Formed" is [[Lexicon/ܓܒܠ|ܓܒܠ]] *gabal*: the Peshitta (ܘܓܒܠ) and the Van Dyke Arabic (وَجَبَلَ) use the same root G-B-L, where Hebrew has יָצַר Y-Ṣ-R; MS follows the two branches that agree (Mishnaic Hebrew גּוֹבְלִין "knead into a mass" is the same root). "From the ground" is the existing [[Lexicon/ܐܪܨܐ|ܐܪܨܐ]] *arṣâ* "earth", as the Arabic Bible has *turāb min al-arḍ*; the Hebrew pun (אָדָם / אֲדָמָה) is not kept. "Into his nostrils" is the clitic ܦ *pi-* with the dual of [[Lexicon/ܐܢܦܐ|ܐܢܦܐ]] *ânpâ* "nose" and the 3ms suffix: *pi-ʾânpîhû*; Hebrew's בְּאַפָּיו is the dual too, Arabic the singular. "Breath of life" is [[Lexicon/ܢܣܡܬܐ|ܢܣܡܬܐ]] *našmâtâ* + [[Lexicon/ܚܝܝܘܬܐ|ܚܝܝܘܬܐ]] *ḥayîyûtâ*, both new coinages on the unanimous roots (N-Š-M everywhere; Ḥ-Y-Y everywhere, MS spelling ܢ-ܣ-ܡ per the consonant chart, PS *š → ܣ). "Became" is the existence particle ܗܘ *hô* 'was' (Arabic has a real "become", *ṣāra*; Hebrew וַיְהִי is 'be'). "A living being" is *li-napsâ ḥayîyâtâ*: *napsâ* is crypto-feminine, so the adjective [[Lexicon/ܚܝܝܐ|ܚܝܝܐ]] *ḥayîyâ* takes its feminine form, as in the Arabic نَفْسًا حَيَّةً.
+
+| Hebrew | Arabic | Aramaic | Middle Semitic |
+| --- | --- | --- | --- |
+| וַיִּיצֶר 'and he formed' | وَجَبَلَ | ܘܓܒܠ | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܓܒܠ\|ܓܒܠ]] *gabal* |
+| יְהוָה 'the LORD' | ٱلرَّبُّ | ܡܪܝܐ | [[Lexicon/ܐܕܘܢܝ\|ܐܕܘܢܝ]] *adônî* |
+| אֱלֹהִים 'God' | ٱلْإِلَٰهُ | ܐܠܗܐ | [[Lexicon/ܐܝܠܗܐ\|ܐܝܠܗܐ]] *êlhâ* |
+| אֶת־ (object marker) | — | ܠ- | — (none: the object follows the verb) |
+| הָאָדָם 'the man' | آدَمَ | ܠܐܕܡ | [[Lexicon/ܗܠ\|ܗܠ]] *hal* + [[Lexicon/ܐܕܡܐ\|ܐܕܡܐ]] *admâ* |
+| עָפָר 'dust' | تُرَابًا | ܥܦܪܐ | [[Lexicon/ܥܦܪܐ\|ܥܦܪܐ]] *ʿaprâ* |
+| מִן־הָאֲדָמָה 'from the ground' | مِنَ ٱلْأَرْضِ | ܡܢ ܐܕܡܬܐ | [[Lexicon/ܡܢ\|ܡܢ]] *min* + *hal* + [[Lexicon/ܐܪܨܐ\|ܐܪܨܐ]] *arṣâ* |
+| וַיִּפַּח 'and he blew' | وَنَفَخَ | ܘܢܦܚ | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܢܦܚ\|ܢܦܚ]] *nafaḥ* |
+| בְּאַפָּיו 'into his nostrils' | فِي أَنْفِهِ | ܒܐܦܘܗܝ | [[Lexicon/ܦ\|ܦ]] *pi-* + [[Lexicon/ܐܢܦܐ\|ܐܢܦܐ]] dual *ʾânpîm* + [[Lexicon/-ܗܘ\|-ܗܘ]] *-hû* = *pi-ʾânpîhû* |
+| נִשְׁמַת חַיִּים 'breath of life' | نَسَمَةَ حَيَاةٍ | ܢܫܡܬܐ ܕܚܝ̈ܶܐ | [[Lexicon/ܢܣܡܬܐ\|ܢܣܡܬܐ]] *našmâtâ* + [[Lexicon/ܕܠ\|ܕܠ]] *dal* + [[Lexicon/ܚܝܝܘܬܐ\|ܚܝܝܘܬܐ]] *ḥayîyûtâ* |
+| וַיְהִי הָאָדָם 'and the man became' | فَصَارَ آدَمُ | ܘܗܘܐ ܐܕܡ | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܗܘ\|ܗܘ]] *hô* + *hal* + *admâ* |
+| לְנֶפֶשׁ חַיָּה 'a living being' | نَفْسًا حَيَّةً | ܠܢܦܫ ܚܝܐ | [[Lexicon/ܠ-\|ܠ-]] *li-* + [[Lexicon/ܢܦܣܐ\|ܢܦܣܐ]] *napsâ* + [[Lexicon/ܚܝܝܐ\|ܚܝܝܐ]] feminine *ḥayîyâtâ* |
+
 ## Shemot
 
 ### Exodus 20:1
