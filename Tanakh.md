@@ -171,7 +171,114 @@ Every word is an existing MS entry. "Creeps" is ܪܡܫ, the swarming creep of He
 | וַיְהִי הָאָדָם 'and the man became' | فَصَارَ آدَمُ | ܘܗܘܐ ܐܕܡ | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܗܘ\|ܗܘ]] *hô* + *hal* + *admâ* |
 | לְנֶפֶשׁ חַיָּה 'a living being' | نَفْسًا حَيَّةً | ܠܢܦܫ ܚܝܐ | [[Lexicon/ܠ-\|ܠ-]] *li-* + [[Lexicon/ܢܦܣܐ\|ܢܦܣܐ]] *napsâ* + [[Lexicon/ܚܝܝܐ\|ܚܝܝܐ]] feminine *ḥayîyâtâ* |
 
+### Genesis 3:19
+
+בְּזֵעַת אַפֶּיךָ תֹּאכַל לֶחֶם עַד שׁוּבְךָ אֶל־הָאֲדָמָה כִּי מִמֶּנָּה לֻקָּחְתָּ כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב
+
+*By the sweat of your brow you shall eat bread, until you return to the ground — for from it you were taken; for dust you are, and to dust you shall return.*
+
+**Middle Semitic:** ܒܥܪܩܐ ܕܠ ܐܢܦܝܟܐ ܬܐܟܠ ܠܚܡܐ، ܥܕ ܐܢ ܬܫܘܒ ܠܗܠ ܐܪܨܐ، ܥܠܐܢ ܡܢܗܐ ܠܘܩܚܬܐ، ܥܠܐܢ ܥܦܪܐ ܐܢܬܐ، ܘܠܥܦܪܐ ܬܫܘܒ
+
+*bi-ʿarqâ dal ʾânpîkâ tâkal laḥmâ, ʿad an tašûv li-hal arṣâ, ʿalʾan minhâ lûqaḥtâ, ʿalʾan ʿaprâ antâ, wa-li-ʿaprâ tašûv*
+
+**Aramaic (Syriac Peshitta):** ܘܒܕܘܥܬܐ ܕܐܦܝ̈ܟ ܬܐܟܘܠ ܠܚܡܐ ܥܕܡܐ ܕܬܗܦܘܟ ܠܐܪܥܐ ܕܡܢܗ̇ ܐܬܢܣܒܬ. ܡܛܠ ܕܥܦܪܐ ܐܢܬ. ܘܠܥܦܪܐ ܬܗܦܘܟ ([peshitta.eu](https://www.peshitta.eu/ot/genesis/3.html), vowel points removed)
+
+*wa-b-ḏûʿtâ d-ʾâp̄ayk teʾkûl laḥmâ, ʿḏammâ d-tehpûk l-arʿâ d-minh ʾetnesbet. ṭəl d-ʿaprâ ʾant, wa-l-ʿaprâ tehpûk* (approximate transliteration)
+
+**Arabic (Smith–Van Dyck):** بِعَرَقِ وَجْهِكَ تَأْكُلُ خُبْزًا حَتَّى تَعُودَ إِلَى ٱلْأَرْضِ ٱلَّتِي أُخِذْتَ مِنْهَا. لِأَنَّكَ تُرَابٌ، وَإِلَى تُرَابٍ تَعُودُ ([getBible](https://api.getbible.net/v2/arabicsv/1/3.json))
+
+*bi-ʿaraqi wajhika taʾkulu khubzan ḥattā taʿūda ilā l-arḍi llatī ʾukhidhta minhā, li-annaka turābun, wa-ilā turābin taʿūdu*
+
+Three coinages, all user rulings: [[Lexicon/ܥܪܩܐ|ܥܪܩܐ]] *ʿarqâ* "sweat" on the Arabic-only root (as [[Lexicon/ܚܩܕ|ܚܩܕ]] — the branches disagree: Hebrew זֵעָה is a hapax occurring only in this verse, and Syriac ܕܘܥܬܳܐ is a different root); [[Lexicon/ܠܚܡܐ|ܠܚܡܐ]] *laḥmâ* "bread" on the pan-Semitic root L-Ḥ-M (Hebrew לֶחֶם, Syriac ܠܚܡܐ, Arabic لَحْم "meat"; the bread sense is 2-1 over Arabic-only خبز); and [[Lexicon/ܠܩܚ|ܠܩܚ]] *laqaḥ* "to take" as a Hebrew-only root (the user's choice over Aramaic ܢܣܒ — the Peshitta's own word here — and Arabic أخذ; the verse needs only the Gp passive *lûqaḥtâ* "you were taken"). "The sweat of your brow" is *bi-ʿarqâ dal ʾânpîkâ*: *ʾânpîkâ* is the dual of ܐܢܦܐ "nose" with the 2ms suffix — the exact Hebrew idiom, since אַפֶּיךָ is itself the nose-dual — where the Arabic Bible has "face" and the Peshitta the plural of nose. *bi-* is the instrument reading, an unruled extended use documented in [[Prepositions]]. "Until you return" is *ʿad an tašûv*, the finite until-clause ruled in the Hadith work, with *li-* for el. "For dust you are" is *ʿaprâ antâ*: a pronoun subject with a noun predicate takes no copula, and "for" is ܥܠܐܢ *ʿalʾan* in both clauses. The dust is *ʿaprâ*, per the ruling that one dust word serves Bible and Qur'an — and the Qur'an's parallel says it three times, "from it We created you, into it We return you, from it We bring you forth once more."
+
+| Hebrew | Arabic | Aramaic | Middle Semitic |
+| --- | --- | --- | --- |
+| בְּזֵעַת 'by the sweat' | بِعَرَقِ | ܒܕܘܥܬܐ | [[Lexicon/ܒ\|ܒ]] *bi-* + [[Lexicon/ܥܪܩܐ\|ܥܪܩܐ]] *ʿarqâ* |
+| אַפֶּיךָ 'of your brow' | وَجْهِكَ | ܕܐܦܝ̈ܟ | [[Lexicon/ܕܠ\|ܕܠ]] *dal* + [[Lexicon/ܐܢܦܐ\|ܐܢܦܐ]] dual *ʾânpîm* + [[Lexicon/-ܟܐ\|-ܟܐ]] *-kâ* = *ʾânpîkâ* |
+| תֹּאכַל 'you shall eat' | تَأْكُلُ | ܬܐܟܘܠ | [[Lexicon/ܐܟܠ\|ܐܟܠ]] G non-past 2m *tâkal* |
+| לֶחֶם 'bread' | خُبْزًا | ܠܚܡܐ | [[Lexicon/ܠܚܡܐ\|ܠܚܡܐ]] *laḥmâ* |
+| עַד 'until' | حَتَّى | ܥܕܡܐ | [[Lexicon/ܥܕ\|ܥܕ]] *ʿad* + [[Lexicon/ܐܢ\|ܐܢ]] *an* |
+| שׁוּבְךָ אֶל־הָאֲדָמָה 'your return to the ground' | تَعُودَ إِلَى ٱلْأَرْضِ | ܕܬܗܦܘܟ ܠܐܪܥܐ | [[Lexicon/ܫܘܒ\|ܫܘܒ]] G non-past 2m *tašûv* + [[Lexicon/ܠ-\|ܠ-]] *li-* + [[Lexicon/ܗܠ\|ܗܠ]] *hal* + [[Lexicon/ܐܪܨܐ\|ܐܪܨܐ]] *arṣâ* |
+| כִּי 'for' | لِأَنَّ | ܡܛܠ ܕ | [[Lexicon/ܥܠܐܢ\|ܥܠܐܢ]] *ʿalʾan* |
+| מִמֶּנָּה 'from it' | مِنْهَا | ܡܢܗ̇ | [[Lexicon/ܡܢܗܐ\|ܡܢܗܐ]] *minhâ* |
+| לֻקָּחְתָּ 'you were taken' | أُخِذْتَ | ܐܬܢܣܒܬ | [[Lexicon/ܠܩܚ\|ܠܩܚ]] Gp past 2m *lûqaḥtâ* |
+| כִּי־עָפָר אַתָּה 'for dust you are' | لِأَنَّكَ تُرَابٌ | ܡܛܠ ܕܥܦܪܐ ܐܢܬ | *ʿalʾan* + [[Lexicon/ܥܦܪܐ\|ܥܦܪܐ]] *ʿaprâ* + [[Lexicon/ܐܢܬܐ\|ܐܢܬܐ]] *antâ* (no copula) |
+| וְאֶל־עָפָר תָּשׁוּב 'and to dust you shall return' | وَإِلَى تُرَابٍ تَعُودُ | ܘܠܥܦܪܐ ܬܗܦܘܟ | [[Lexicon/ܘ\|ܘ]] *wa-* + *li-* + *ʿaprâ* + *tašûv* |
+
+Qur'an 20:55 retells the return to the ground: "from it We created you, into it We return you, and from it We will bring you forth once more" — MS *minhâ paʿalnâkûm wa-pihâ našâtêkûm šôb wa-minhâ našâtêkûm šôb*. See [[Quran 20:55]]. [Hebrew Genesis 3:19](https://www.sefaria.org/Genesis.3.19) · [Syriac Genesis 3:19](https://www.peshitta.eu/ot/genesis/3.html)
+
+### Genesis 22:2
+
+וַיֹּאמֶר קְחָ־נָא אֶת־בִּנְךָ אֶת־יְחִידְךָ אֲשֶׁר־אָהַבְתָּ אֶת־יִצְחָק וְלֶךְ־לְךָ אֶל־אֶרֶץ הַמֹּרִיָּה וְהַעֲלֵהוּ שָׁם לְעֹלָה עַל אַחַד הֶהָרִים אֲשֶׁר אֹמַר אֵלֶיךָ
+
+*And he said: "Take, pray, your son, your only one, whom you love — Isaac — and go to the land of Moriah, and offer him up there as a burnt offering on one of the mountains that I will tell you of."*
+
+**Middle Semitic:** ܘܐܡܪ: «ܠܩܚ ܒܝܢܟܐ ܘܚܝܕܟܐ ܠܝܕ ܚܒܒܬܐ، ܐܝܣܚܩ، ܘܗܠܟ ܠܗܠ ܐܪܨܐ ܕܠ ܡܘܪܝܐ، ܘܫܥܠܝܗܘ ܬܡܐܢ ܠܥܠܐܬܐ، ܥܠ ܘܚܕ ܡܢ ܗܠ ܛܘܪܝܢ ܠܝܕ ܐܡܪ ܠܟܐ!»
+
+*wa-âmar: "ləqəḥ bênkâ waḥîdkâ, lîd ḥəbabtâ — ʾisḥâq — wa-həlak li-hal arṣâ dal môriyâ, wa-šaʿlêhû tammân li-ʿlâtâ, ʿal waḥad men hal ṭûrîn, lîd ʾâmar likâ!"*
+
+**Aramaic (Syriac Peshitta):** ܘܶܐܡܰܪ ܠܶܗ. ܕܒܰܪ ܠܰܒܪܳܟ ܠܺܝܚܺܝܕܳܝܳܟ ܕܪܳܚܶܡ ܐܰܢ̱ܬ ܠܺܐܝܣܚܳܩ: ܘܙܶܠ ܠܳܟ ܠܰܐܪܥܳܐ ܕܳܐܡܽܘܪ̈ܳܝܶܐ: ܘܰܐܣܶܩܳܝܗܝ ܬܰܡܳܢ ܠܰܥܠܳܬܳܐ ܥܰܠ ܚܰܕ ܡܶܢ ܛܽܘܪ̈ܶܐ ܕܺܐܡܰܪ ܠܳܟ ([peshitta.eu](https://www.peshitta.eu/ot/genesis/22.html), vowel points removed)
+
+*wa-ʾmar leh. dbar ləḇrāḵ lîḥîḏāyāḵ d-rāḥem ʾant l-ʾIsḥāq: we-zel lāḵ l-arʿā d-ʾāmōrāyē: wa-ʾsīqāyhi tamān l-ʿlāṯā ʿal ḥad men ṭûrē d-ʾmar lāḵ* (approximate transliteration)
+
+**Arabic (Smith–Van Dyck):** فَقَالَ: «خُذِ ٱبْنَكَ وَحِيدَكَ، ٱلَّذِي تُحِبُّهُ، إِسْحَاقَ، وَٱذْهَبْ إِلَى أَرْضِ ٱلْمُرِيَّا، وَأَصْعِدْهُ هُنَاكَ مُحْرَقَةً عَلَى أَحَدِ ٱلْجِبَالِ ٱلَّذِي أَقُولُ لَكَ» ([getBible](https://api.getbible.net/v2/arabicsv/1/22.json))
+
+*fa-qāla: khudhi bnaka wa-ḥīdaka, lladhī tuḥibbuhu, ʾIsḥāqa, wa-ḏhab ilā ʾarḍi l-muriyyā, wa-ʾaṣʿidhu hunāka muḥraqatan ʿalā ʾaḥadi l-jibāli lladhī ʾaqūlu laka*
+
+"Take" is *ləqəḥ*, the G imperative of [[Lexicon/ܠܩܚ|ܠܩܚ]] *laqaḥ* — the word coined for Genesis 3:19 has its first imperative here. The entreaty particle קְחָ־נָא "take, pray" is left implicit, as emphasis was at [[Quran 21:105]]; see [[Morphosyntax#Wishes and commands]] on request particles. "Your only one" is *waḥîdkâ*, [[Lexicon/ܘܚܝܕ|ܘܚܝܕ]] *waḥîd* + *-kâ* — the same formation as the Van Dyke Arabic وَحِيدَكَ *waḥīdaka*, from the root of *waḥad* "one". "Whom you love" is *lîd ḥəbabtâ*, the Leviticus love-verb; the Arabic Bible too uses the ḥ-b-b root (تُحِبُّهُ), where the Peshitta has rḥm. *ʾisḥâq* (ܐܝܣܚܩ) and *môriyâ* (ܡܘܪܝܐ) are ad hoc names with no entries, as *isrâ'êl* at the Shema; the Peshitta reads "the land of the Amorites" (ܕܳܐܡܽܘܪ̈ܳܝܶܐ) where the Hebrew and Arabic have Moriah. "Go" is *həlak*, the G imperative of [[Lexicon/ܗܠܟ|ܗܗܠܟ]] *hîllak*; the Hebrew's intensified לֶךְ־לְךָ and the Arabic's plain imperative both find one MS form. "Offer him up" is *wa-šaʿlêhû*, the C imperative of [[Lexicon/ܥܠܝ|ܥܠܝ]] *ʿəlê* with the object suffix — the stem already meant "to offer up". "There" is the new adverb [[Lexicon/ܬܡܐܢ|ܬܡܐܢ]] *tammân*; "as a burnt offering" is *li-ʿlâtâ*, the new noun on the "ascend" root, where the Arabic Bible has مُحْرَقَة (from حَرِقَ "burn"); and "mountains" is [[Lexicon/ܛܘܪܐ|ܛܘܪܐ]] *ṭûrâ* (Syriac and Qur'anic Arabic ṭūr) against the Arabic Bible's جِبَال. "One of the mountains" is *waḥad men hal ṭûrîn*, as the Hebrew has the definite. "That I will tell you" is *lîd ʾâmar likâ* — the plain non-past is the future, and *likâ* is the fused *li-* + 2ms.
+
+| Hebrew | Arabic | Aramaic | Middle Semitic |
+| --- | --- | --- | --- |
+| וַיֹּאמֶר 'and he said' | فَقَالَ | ܘܶܐܡܰܪ | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܐܡܪ\|ܐܡܪ]] G past 3m *âmar* |
+| קְחָ־נָא 'take, pray' | خُذِ | ܕܒܰܪ | [[Lexicon/ܠܩܚ\|ܠܩܚ]] G imperative m *ləqəḥ* (נָא implicit) |
+| אֶת־בִּנְךָ 'your son' | ٱبْنَكَ | ܠܰܒܪܳܟ | [[Lexicon/ܒܝܢܐ\|ܒܝܢܐ]] *bênâ* + [[Lexicon/-ܟܐ\|-ܟܐ]] *-kâ* = *bênkâ* |
+| אֶת־יְחִידְךָ 'your only one' | وَحِيدَكَ | ܠܺܝܚܺܝܕܳܝܳܟ | [[Lexicon/ܘܚܝܕ\|ܘܚܝܕ]] *waḥîd* + *-kâ* = *waḥîdkâ* |
+| אֲשֶׁר־אָהַבְתָּ 'whom you loved' | ٱلَّذِي تُحِبُّهُ | ܕܪܳܚܶܡ ܐܰܢ̱ܬ | [[Lexicon/ܠܝܕ\|ܠܝܕ]] *lîd* + [[Lexicon/ܚܒܒ\|ܚܒܒ]] G past 2m *ḥəbabtâ* |
+| אֶת־יִצְחָק 'Isaac' | إِسْحَاقَ | ܠܺܐܝܣܚܳܩ | ܐܝܣܚܩ *ʾisḥâq* (name, no entry) |
+| וְלֶךְ־לְךָ 'and go' | وَٱذْهَبْ | ܘܙܶܠ ܠܳܟ | *wa-* + [[Lexicon/ܗܠܟ\|ܗܠܟ]] G imperative m *həlak* |
+| אֶל־אֶרֶץ הַמֹּרִיָּה 'to the land of Moriah' | إِلَى أَرْضِ ٱلْمُرِيَّا | ܠܰܐܪܥܳܐ ܕܳܐܡܽܘܪ̈ܳܝܶܐ | [[Lexicon/ܠ-\|ܠ-]] *li-* + [[Lexicon/ܗܠ\|ܗܠ]] *hal* + [[Lexicon/ܐܪܨܐ\|ܐܪܨܐ]] *arṣâ* + [[Lexicon/ܕܠ\|ܕܠ]] *dal* + ܡܘܪܝܐ *môriyâ* (name; Peshitta "the Amorites") |
+| וְהַעֲלֵהוּ 'and offer him up' | وَأَصْعِدْهُ | ܘܰܐܣܶܩܳܝܗܝ | *wa-* + [[Lexicon/ܥܠܝ\|ܥܠܝ]] C imperative *šaʿlê* + [[Lexicon/-ܗܘ\|-ܗܘ]] *-hû* = *šaʿlêhû* |
+| שָׁם 'there' | هُنَاكَ | ܬܰܡܳܢ | [[Lexicon/ܬܡܐܢ\|ܬܡܐܢ]] *tammân* |
+| לְעֹלָה 'as a burnt offering' | مُحْرَقَةً | ܠܰܥܠܳܬܳܐ | [[Lexicon/ܠ-\|ܠ-]] *li-* + [[Lexicon/ܥܠܐܬܐ\|ܥܠܐܬܐ]] *ʿlâtâ* |
+| עַל אַחַד הֶהָרִים 'on one of the mountains' | عَلَى أَحَدِ ٱلْجِبَالِ | ܥܰܠ ܚܰܕ ܡܶܢ ܛܽܘܪ̈ܶܐ | [[Lexicon/ܥܠ-\|ܥܠ-]] *ʿal* + [[Lexicon/ܘܚܕ\|ܘܚܕ]] *waḥad* + [[Lexicon/ܡܢ\|ܡܢ]] *men* + *hal* + [[Lexicon/ܛܘܪܐ\|ܛܘܪܐ]] plural *ṭûrîn* |
+| אֲשֶׁר אֹמַר אֵלֶיךָ 'that I will tell you' | ٱلَّذِي أَقُولُ لَكَ | ܕܺܐܡܰܪ ܠܳܟ | [[Lexicon/ܠܝܕ\|ܠܝܕ]] *lîd* + [[Lexicon/ܐܡܪ\|ܐܡܪ]] G non-past 1sg *ʾâmar* (the plain non-past as future) + [[Lexicon/ܠܟܐ\|ܠܟܐ]] *likâ* |
+
+The Qur'an retells the story at [37:102–107](https://quran.com/saffat/102) (the sacrifice of the unnamed son). The verse completes the vocabulary stress test proposed with it in [[todoideas]]: the gaps it exposed were *laḥmâ*-class coinages on existing roots (*waḥîd*, *ʿlâtâ*), two small new roots (*ṭûrâ* "mountain", *tammân* "there"), and two ad hoc names.
+
 ## Shemot
+
+### Exodus 3:14
+
+וַיֹּאמֶר אֱלֹהִים אֶל־מֹשֶׁה אֶהְיֶה אֲשֶׁר אֶהְיֶה וַיֹּאמֶר כֹּה תֹאמַר לִבְנֵי יִשְׂרָאֵל אֶהְיֶה שְׁלָחַנִי אֲלֵיכֶם
+
+*And God said to Moses: "I am who I am." And he said: "Thus you shall say to the children of Israel: 'I AM has sent me to you.'"*
+
+**Middle Semitic:** ܘܐܡܪ ܐܝܠܗܐ ܠܡܘܫܐ: «ܐܢܐ ܠܝܕ ܐܢܐ.» ܘܐܡܪ: «ܟܗܘܐ ܬܐܡܪ ܠܒܝܢܝܢ ܕܠ ܐܣܪܐܝܠ: ܗܘܐ ܐܪܣܠܢܝ ܠܟܘܡ!»
+
+*wa-âmar êlhâ li-mûšâ: "anâ lîd anâ." wa-âmar: "ki-hazâ tâmar li-bênîn dal isrâ'êl: huwâ ârsalnî lakûm!"*
+
+**Aramaic (Syriac Peshitta):** ܘܶܐܡܰܪ ܐܰ‌ܠܳܗܳܐ ܠܡܽܘܫܶܐ. ܐܰܗܝܰܗ ܐܰܫܪܰܗܝܰܗ. ܘܶܐܡܰܪ ܗܳܟܰܢܳܐ ܬܺܐܡܰܪ ܠܰܒܢܰܝ̈ ܝܺܣܪܳܐܶܝܠ. ܐܰܗܝܰܗ ܫܰܕܪܰܢܝ ܥܠܰܝܟܽܘܢ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/3.html), vowel points removed)
+
+*wa-ʾmar alāhā l-Mūšē. ʾAhyah ʾašr-ahyah. wa-ʾmar hākannā tiʾmar la-bnay Yisrāʾēl. ʾAhyah šadran ʿlayḵūn* (approximate transliteration)
+
+**Arabic (Smith–Van Dyck):** فَقَالَ ٱللَّهُ لِمُوسَى: «أَهْيَهِ ٱلَّذِي أَهْيَهْ». وَقَالَ: «هَكَذَا تَقُولُ لِبَنِي إِسْرَائِيلَ: أَهْيَهْ أَرْسَلَنِي إِلَيْكُمْ» ([getBible](https://api.getbible.net/v2/arabicsv/2/3.json))
+
+*fa-qāla llāhu li-Mūsā: ʾahyaha lladhī ʾahyah. wa-qāla: hākadhā taqūlu li-banī ʾIsrāʾīla: ʾahyah ʾarsalanī ilaykum*
+
+The name אֶהְיֶה is rendered by pronoun predication, the user's ruling: *anâ lîd anâ* "I [am] who I [am]", as [[Tanakh#Exodus 20:5]] has *anâ adônî* with no copula for a pronoun subject. The MS pronoun is time-open, as the Hebrew name is read both "I am" and "I will be"; the plain non-past would cover the future reading, and the pronoun covers both. In the report "אֶהְיֶה שְׁלָחַנִי" the name recurs as a subject, and MS carries it with the third-person pronoun: *huwâ ârsalnî* "HE sent me" — the Name tracked through the person the grammar needs, as the Hebrew tracks one word through "I am" and "[I AM] sent me". The ancient versions point the same way: the Peshitta keeps the Hebrew sound as a name (ܐܰܗܝܰܗ ܐܰܫܪܰܗܝܰܗ, even borrowing אֲשֶׁר as ܐܰܫܪܰ), and the Van Dyke transliterates (أَهْيَهِ ٱلَّذِي أَهْيَهْ). "Send" is the new quadriliteral [[Lexicon/ܐܪܣܠ|ܐܪܣܠ]] *ʾârsal* — the user's Arabic-only ruling on the strength of Qur'anic رَسُول *rasûl* "messenger"; the branch count would have favored Hebrew-Aramaic ש-ܠ-ܚ, and the Peshitta has a third root (ܫܰܕܰܪ). "Thus" is *ki-hazâ*, the clitic *ki-* "as" with the demonstrative — the same formation as the Van Dyke's هَكَذَا. *mûšâ* and *isrâ'êl* are ad hoc names, as at [[Quran 20:11]] and the Shema; *lakûm* is the fused *li-* + 2pl.
+
+| Hebrew | Arabic | Aramaic | Middle Semitic |
+| --- | --- | --- | --- |
+| וַיֹּאמֶר 'and he said' | فَقَالَ | ܘܶܐܡܰܪ | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܐܡܪ\|ܐܡܪ]] G past 3m *âmar* |
+| אֱלֹהִים 'God' | ٱللَّهُ | ܐܰ‌ܠܳܗܳܐ | [[Lexicon/ܐܝܠܗܐ\|ܐܝܠܗܐ]] *êlhâ* |
+| אֶל־מֹשֶׁה 'to Moses' | لِمُوسَى | ܠܡܽܘܫܶܐ | [[Lexicon/ܠ-\|ܠ-]] *li-* + ܡܘܫܐ *mûšâ* (ad hoc, [[Quran 20:11]]) |
+| אֶהְיֶה אֲשֶׁר אֶהְיֶה 'I am who I am' | أَهْيَهِ ٱلَّذِي أَهْيَهْ | ܐܰܗܝܰܗ ܐܰܫܪܰܗܝܰܗ | [[Lexicon/ܐܢܐ\|ܐܢܐ]] *anâ* + [[Lexicon/ܠܝܕ\|ܠܝܕ]] *lîd* + *anâ* (pronoun predication, no copula) |
+| וַיֹּאמֶר כֹּה תֹאמַר 'and he said: thus you shall say' | وَقَالَ هَكَذَا تَقُولُ | ܘܶܐܡܰܪ ܗܳܟܰܢܳܐ ܬܺܐܡܰܪ | *wa-âmar* + [[Lexicon/ܟ\|ܟ]] *ki-* + [[Lexicon/ܗܘܐ\|ܗܘܐ]] *hazâ* + [[Lexicon/ܐܡܪ\|ܐܡܪ]] non-past 2m *tâmar* |
+| לִבְנֵי יִשְׂרָאֵל 'to the children of Israel' | لِبَنِي إِسْرَائِيلَ | ܠܰܒܢܰܝ̈ ܝܺܣܪܳܐܶܝܠ | *li-* + [[Lexicon/ܒܝܢܐ\|ܒܝܢܐ]] plural *bênîn* + [[Lexicon/ܕܠ\|ܕܠ]] *dal* + ܐܣܪܐܝܠ *isrâ'êl* (ad hoc, [[Tanakh#Deuteronomy 6:4]]) |
+| אֶהְיֶה שְׁלָחַנִי 'ehyeh sent me' | أَهْيَهْ أَرْسَلَنِي | ܐܰܗܝܰܗ ܫܰܕܪܰܢܝ | [[Lexicon/ܗܘܐ\|ܗܘܐ]] *huwâ* + [[Lexicon/ܐܪܣܠ\|ܐܪܣܠ]] G past 3m *ʾârsal* + [[Lexicon/-ܢܝ\|-ܢܝ]] *-nî* = *ʾârsalnî* |
+| אֲלֵיכֶם 'to you' | إِلَيْكُمْ | ܥܠܰܝܟܽܘܢ | [[Lexicon/ܠܟܘܡ\|ܠܟܘܡ]] *lakûm* |
+
+The parallel scene is drafted at [[Quran 20:11]]–[[Quran 20:14]], where the Qur'an has God answer the same question with a self-identification instead of a name: إِنِّي أَنَا رَبُّكَ — MS *anâ rabbâkâ*. [Hebrew Exodus 3:14](https://www.sefaria.org/Exodus.3.14) · [Syriac Exodus 3:14](https://www.peshitta.eu/ot/exodus/3.html)
 
 ### Exodus 20:1
 
@@ -328,7 +435,67 @@ Every word is an existing MS entry. "Make" is ܦܥܠ *paʿal* (Hebrew עָשָׂ
 | וְעַל־רִבֵּעִים 'and upon the fourth' | وَٱلرَّابِعِ | ܘܥܠ ܐܪܒܥܐ ܕܪܝܢ | ܘܥܠ + ܗܠ [[Lexicon/ܕܘܪܐ\|ܕܘܪܐ]] ܗܠ [[Lexicon/ܪܒܝܥܐ\|ܪܒܝܥܐ]] *hal dôrâ hal ravîʿâ* |
 | לְשֹׂנְאָי 'of those who hate me' | مِنْ مُبْغِضِيَّ | ܠܣܢܐܝ | [[Lexicon/ܠ-\|ܠ-]] *li-* + *hal* + [[Lexicon/ܫܢܐ\|ܫܢܐ]] masculine plural G participle *mašnaʾîn* + object suffix *-nî* |
 
-## Vayikra
+### Exodus 20:6
+
+וְעֹשֶׂה חֶסֶד לַאֲלָפִים לְאֹהֲבַי וּלְשֹׁמְרֵי מִצְוֺתָי
+
+*…and showing kindness to thousands, to those who love me and to those who keep my commandments.* (The verse completes the sentence of [[Tanakh#Exodus 20:5]].)
+
+**Middle Semitic:** ܘܠܝܕ ܝܦܥܠ ܚܣܝܢܘܬܐ ܠܐܠܦܝܢ، ܠܗܠ ܡܚܒܒܝܢܢܝ ܘܠܗܠ ܡܢܛܪܝܢ ܕܠ ܦܘܩܕܢܝܢܢܝ
+
+*wa-lîd yapʿal ḥasnûtâ li-ʾalafîn, li-hal maḥbəbînnî wa-li-hal manṭarîn dal puqdânînnî*
+
+**Aramaic (Syriac Peshitta):** ܘܥܳܒܶܕ ܐ̱ܢܳܐ ܛܰܝܒܽܘܬܳܐ ܠܰܐܠܦ̈ܶܐ ܕܕܳܖ̈ܶܐ ܠܖ̈ܳܚܡܰܝ. ܘܰܠܢܳܛܖ̈ܰܝ ܦܽܘܩܕ̈ܳܢܰܝ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
+
+*wa-ʿḇeḏ ḇnā ṭayḇūṯā l-ʾalp̄ē ḏ-ḏārē l-rāḥmay wa-l-nāṭray puqdānay* (approximate transliteration)
+
+**Arabic (Smith–Van Dyck):** وَأَصْنَعُ إِحْسَانًا إِلَى أُلُوفٍ مِنْ مُحِبِّيَّ وَحَافِظِي وَصَايَايَ ([getBible](https://api.getbible.net/v2/arabicsv/2/20.json))
+
+*wa-ʾaṣnaʿu iḥsānan ilā ʾulūfin min muḥibbiyya wa-ḥāfiẓī waṣāyāya*
+
+The sentence begun at 20:5 continues: *wa-lîd yapʿal* "and who does", with ܦܥܠ *paʿal* "do, make" in the same relative chain as *wa-lîd yapqad* before it. "Kindness" is the new abstract [[Lexicon/ܚܣܝܢܘܬܐ|ܚܣܝܢܘܬܐ]] *ḥasnûtâ* on the stative ܚܣܝܢ *ḥasîn* "to be good" — the same root and -ûtâ pattern as the Van Dyke Arabic's إِحْسَان *iḥsān* (user ruling); the Peshitta has ܛܰܝܒܽܘܬܳܐ "goodness" from a different root, and the Hebrew חֶסֶד carries a covenant-loyalty nuance stronger than plain goodness, flagged in the entry. "Thousands" is the plural of the existing ܐܠܦܐ *ʾalafâ*; the Peshitta and Van Dyke read "thousands of generations/lovers", but MS keeps the Hebrew plain. "Those who love me" is *li-hal maḥbəbînnî*, the definite plural G participle of ܚܒܒ *ḥəbab* with the 1cs suffix — the exact mirror of 20:5's *li-hal mašnaʾînnî* "those who hate me", and the Arabic Bible's مُحِبِّيَّ is the same ḥ-b-b root. "Keep" is the new [[Lexicon/ܢܛܪ|ܢܛܪ]] *naṭar* on the Northwest root ܢ-ܛ-ܪ (the Peshitta's own word here; the Van Dyke's حَافِظ is a different root), and "my commandments" is *puqdânînnî*, the plural of the new [[Lexicon/ܦܘܩܕܢܐ|ܦܘܩܕܢܐ]] *puqdânâ* on the D stem of ܦܩܕ *paqad* "to command" — the plain "order" remains ܐܡܪܐ *ʾamrâ*. With 20:5 and 20:6 the sentence is complete: God visits guilt to the fourth generation of those who hate him, and does kindness to thousands of those who love him.
+
+| Hebrew | Arabic | Aramaic | Middle Semitic |
+| --- | --- | --- | --- |
+| וְעֹשֶׂה 'and doing' | وَأَصْنَعُ | ܘܥܳܒܶܕ | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܠܝܕ\|ܠܝܕ]] *lîd* + [[Lexicon/ܦܥܠ\|ܦܥܠ]] non-past 3m *yapʿal* |
+| חֶסֶד 'kindness' | إِحْسَانًا | ܛܰܝܒܽܘܬܳܐ | [[Lexicon/ܚܣܝܢܘܬܐ\|ܚܣܝܢܘܬܐ]] *ḥasnûtâ* (user ruling) |
+| לַאֲלָפִים 'to thousands' | إِلَى أُلُوفٍ | ܠܰܐܠܦ̈ܶܐ | [[Lexicon/ܠ-\|ܠ-]] *li-* + [[Lexicon/ܐܠܦܐ\|ܐܠܦܐ]] plural *ʾalafîn* |
+| לְאֹהֲבַי 'to those who love me' | مِنْ مُحِبِّيَّ | ܠܖ̈ܳܚܡܰܝ | *li-hal* + [[Lexicon/ܚܒܒ\|ܚܒܒ]] G participle plural *maḥbəbîn* + [[Lexicon/-ܢܝ\|-ܢܝ]] *-nî* = *maḥbəbînnî* (cf. [[Tanakh#Exodus 20:5]] *mašnaʾînnî*) |
+| וּלְשֹׁמְרֵי מִצְוֺתָי 'and to keepers of my commandments' | وَحَافِظِي وَصَايَايَ | ܘܰܠܢܳܛܖ̈ܰܝ ܦܽܘܩܕ̈ܳܢܰܝ | *wa-li-hal* + [[Lexicon/ܢܛܪ\|ܢܛܪ]] G participle plural *manṭarîn* + [[Lexicon/ܕܠ\|ܕܠ]] *dal* + [[Lexicon/ܦܘܩܕܢܐ\|ܦܘܩܕܢܐ]] plural *puqdânîn* + *-nî* = *puqdânînnî* |
+
+### Exodus 20:7
+
+לֹא תִשָּׂא אֶת־שֵׁם־יְהוָה אֱלֹהֶיךָ לַשָּׁוְא כִּי לֹא יְנַקֶּה יְהוָה אֵת אֲשֶׁר־יִשָּׂא אֶת־שְׁמוֹ לַשָּׁוְא
+
+*You shall not bear the name of the LORD your God in vain, for the LORD will not acquit the one who bears his name in vain.*
+
+**Middle Semitic:** ܠܐ ܬܘܒܠ ܫܡܐ ܕܠ ܐܕܘܢܝ ܐܝܠܗܟܐ ܒܒܛܠܘܬܐ، ܥܠܐܢ ܠܐ ܝܙܝܟܐ ܐܕܘܢܝ ܠܝܕ ܝܘܒܠ ܫܡܗܘ ܒܒܛܠܘܬܐ
+
+*lâ tôbal šâmâ dal adônî êlahkâ bi-baṭlûtâ, ʿalʾan lâ yazîkkâ adônî lîd yôbal šâmâhû bi-baṭlûtâ*
+
+**Aramaic (Syriac Peshitta):** ܠܳܐ ܬܺܐܡܶܐ ܒܰܫܡܶܗ ܕܡܳܪܝܳܐ ܐܰܠܳܗܳܟ ܒܕܰܓܳܠܽܘܬܳܐ. ܡܶܛܽܠ ܕܠܳܐ ܡܙܰܟܶܐ ܡܳܪܝܳܐ ܠܡܰܢ ܕܝܳܡܶܐ ܒܰܫܡܶܗ ܒܕܰܓܳܠܽܘܬܳܐ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
+
+*"Do not swear by the name of the LORD your God in falsehood, for the LORD will not acquit the one who swears by his name in falsehood."*
+
+**Arabic (Smith–Van Dyck):** لَا تَنْطِقْ بِٱسْمِ ٱلرَّبِّ إِلَٰهِكَ بَاطِلًا. لِأَنَّ ٱلرَّبَّ لَا يُبْرِئُ مَنْ نَطَقَ بِٱسْمِهِ بَاطِلًا ([getBible](https://api.getbible.net/v2/arabicsv/2/20.json))
+
+*"Do not utter the name of the LORD your God in vain, for the LORD will not acquit the one who utters his name in vain."*
+
+The draft kept the Hebrew's own image — *lâ tôbal* "you shall not bear/carry", the hollow verb ܘܒܠ *wôbal* (the literal sense of נָשָׂא); the Peshitta and Van Dyke both replace it with their own idiom ("swear by the name falsely", "utter the name in vain"). "Name" is the new [[Lexicon/ܫܡܐ|ܫܡܐ]] *šâmâ* on the unanimous root ܫ-ܡ-ʾ (Hebrew שֵׁם, Aramaic ܫܡܐ, Arabic ٱلِٱسْم). "In vain" is *bi-baṭlûtâ*, the manner-adverb ruling (*bi-* + the -ûtâ abstract) on the existing ܒܛܠ *baṭal* "become void" — the user's choice; the Van Dyke's بَاطِلًا is the same root, the Peshitta's ܒܕܰܓܳܠܽܘܬܳܐ "in falsehood" the same construction. "Acquit" is the D stem of the new [[Lexicon/ܙܟܐ 2|ܙܟܐ 2]] *zakâ* on z-k-ʾ (Syriac ܙܰܟܳܐ + Arabic زَكَا + Hebrew זָכָה — three branches; the Peshitta's ܡܙܰܟܶܐ is its D): *yazîkkâ*, homograph 2 beside the demonstrative ܙܟܐ "that". "His name" is *šâmâhû*, the suffix straight on the lexical form.
+
+| Hebrew | Arabic | Aramaic | Middle Semitic |
+| --- | --- | --- | --- |
+| לֹא תִשָּׂא 'you shall not bear' | لَا تَنْطِقْ 'do not utter' | ܠܳܐ ܬܺܐܡܶܐ 'do not swear' | [[Lexicon/ܠܐ\|ܠܐ]] *lâ* + [[Lexicon/ܘܒܠ\|ܘܒܠ]] non-past 2m *tôbal* |
+| אֶת־שֵׁם־יְהוָה אֱלֹהֶיךָ 'the name of the LORD your God' | بِٱسْمِ ٱلرَّبِّ إِلَٰهِكَ | ܒܰܫܡܶܗ ܕܡܳܪܝܳܐ ܐܰܠܳܗܳܟ | [[Lexicon/ܫܡܐ\|ܫܡܐ]] *šâmâ* + [[Lexicon/ܕܠ\|ܕܠ]] *dal* + [[Lexicon/ܐܕܘܢܝ\|ܐܕܘܢܝ]] *adônî* + [[Lexicon/ܐܝܠܗܐ\|ܐܝܠܗܐ]] + [[Lexicon/-ܟܐ\|-ܟܐ]] *êlahkâ* |
+| לַשָּׁוְא 'in vain' | بَاطِلًا | ܒܕܰܓܳܠܽܘܬܳܐ | [[Lexicon/ܒ\|ܒ]] *bi-* + [[Lexicon/ܒܛܠܘܬܐ\|ܒܛܠܘܬܐ]] *baṭlûtâ* |
+| כִּי 'for' | لِأَنَّ | ܡܶܛܽܠ ܕ | [[Lexicon/ܥܠܐܢ\|ܥܠܐܢ]] *ʿalʾan* |
+| לֹא יְנַקֶּה 'he will not acquit' | لَا يُبْرِئُ | ܠܳܐ ܡܙܰܟܶܐ | [[Lexicon/ܠܐ\|ܠܐ]] + [[Lexicon/ܙܟܐ 2\|ܙܟܐ 2]] D non-past 3m *yazîkkâ* |
+| יְהוָה 'the LORD' | ٱلرَّبَّ | ܡܳܪܝܳܐ | [[Lexicon/ܐܕܘܢܝ\|ܐܕܘܢܝ]] *adônî* |
+| אֵת אֲשֶׁר־יִשָּׂא 'the one who bears' | مَنْ نَطَقَ 'who utters' | ܠܡܰܢ ܕܝܳܡܶܐ 'who swears' | [[Lexicon/ܠܝܕ\|ܠܝܕ]] *lîd* + [[Lexicon/ܘܒܠ\|ܘܒܠ]] non-past 3m *yôbal* |
+| אֶת־שְׁמוֹ 'his name' | بِٱسْمِهِ | ܒܰܫܡܶܗ | *šâmâ* + [[Lexicon/-ܗܘ\|-ܗܘ]] *-hû* = *šâmâhû* |
+| לַשָּׁוְא 'in vain' | بَاطِلًا | ܒܕܰܓܳܠܽܘܬܳܐ | *bi-baṭlûtâ* |
+
+## Vayikra## Vayikra
 
 ### Leviticus 19:18
 

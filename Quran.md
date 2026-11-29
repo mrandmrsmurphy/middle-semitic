@@ -177,7 +177,79 @@ Genesis 2:7 is the biblical parallel: Hebrew וַיִּיצֶר…עָפָר "fo
 | بَشَرًا *basharan* | a mortal | [[Lexicon/ܒܫܪܐ\|ܒܫܪܐ]] *bašrâ* |
 | مِّن طِينٍ *min ṭīnin* | from clay | [[Lexicon/ܡܢ\|ܡܢ]] *min* + [[Lexicon/ܛܝܢܐ\|ܛܝܢܐ]] *ṭînâ* |
 
-The next verse, [38:72](https://quran.com/sad/72), completes the parallel with [[Tanakh#Genesis 2:7]]: فَإِذَا سَوَّيْتُهُ وَنَفَخْتُ فِيهِ مِن رُّوحِي "when I have proportioned him and breathed into him of My spirit" — the proportioning and the divine breath, clay where Genesis has dust. رُوح "spirit" will need an MS ruling when 38:72 is drafted.
+The next verse, [38:72](https://quran.com/sad/72), completes the parallel with [[Tanakh#Genesis 2:7]]: فَإِذَا سَوَّيْتُهُ وَنَفَخْتُ فِيهِ مِن رُّوحِي "when I have proportioned him and breathed into him of My spirit" — the proportioning and the divine breath, clay where Genesis has dust. رُوح "spirit" is the existing ܪܘܚܐ *rûḥâ* "wind, spirit" — see [[Quran 38:72]].
+
+### Quran 38:72
+
+فَإِذَا سَوَّيْتُهُۥ وَنَفَخْتُ فِيهِ مِن رُّوحِى فَقَعُوا۟ لَهُۥ سَٰجِدِينَ
+
+*So when I have formed him and breathed into him of My spirit, fall down before him in prostration.* [Arabic text](https://quran.com/sad/72) · [Word-by-word analysis](https://corpus.quran.com/wordbyword.jsp?chapter=38&verse=72)
+
+**Middle Semitic:** ܘܡܝܬܝ ܓܒܠܬܘܗܘ ܘܢܦܚܬܘ ܦܗܘ ܡܢ ܪܘܚܐܢܝ، ܘܣܓܕܢܐ ܠܗܘ!
+
+*wa-mêtê gabaltûhû wa-nafaḥtû pihû min rûḥânî — wa-sagədnâ lihû!*
+
+فَإِذَا is *wa-mêtê*, as at [[Quran 20:11]]. سَوَّيْتُهُ "I proportioned him" is *gabaltûhû*, the G past 1sg of [[Lexicon/ܓܒܠ|ܓܒܠ]] *gabal* "form" with the 3ms suffix — the Genesis 2:7 verb, keeping the clay-forming parallel (the D stem of [[Lexicon/ܟܘܢ|ܟܘܢ]] *kôn* "form, constitute" was available). نَفَخْتُ فِيهِ is *nafaḥtû pihû*: ܢܦܚ G past 1sg plus the fused *pi-* + 3ms form, as *wa-fīhā* became *wa-pihâ* at [[Quran 20:55]]. مِن رُّوحِي is *min rûḥânî*, [[Lexicon/ܪܘܚܐ|ܪܘܚܐ]] *rûḥâ* "wind, spirit" — which has carried the sense "spirit" all along; no new word was needed. فَقَعُوا لَهُ سَاجِدِينَ merges into *wa-sagədnâ lihû*: Arabic's "fall down before him prostrating" is one verb in MS, [[Lexicon/ܣܓܕ|ܣܓܕ]] *sagad*, the exact cognate of سَجَدَ (S-G-D in all three branches; Exodus 20:5 uses *tasgad* for hishtaḥăwâ), with the plural imperative and *lihû* for لَهُ.
+
+| Arabic | Meaning in the verse | Middle Semitic |
+| --- | --- | --- |
+| فَإِذَا *fa-idhā* | so when | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܡܝܬܝ\|ܡܝܬܝ]] *mêtê* |
+| سَوَّيْتُهُۥ *sawwaytuhu* | I proportioned him | [[Lexicon/ܓܒܠ\|ܓܒܠ]] G past 1sg *gabaltû* + [[Lexicon/-ܗܘ\|-ܗܘ]] *-hû* = *gabaltûhû* |
+| وَنَفَخْتُ *wa-nafaḥtu* | and I breathed | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܢܦܚ\|ܢܦܚ]] G past 1sg *nafaḥtû* |
+| فِيهِ *fīhi* | into him | [[Lexicon/ܦܗܘ\|ܦܗܘ]] *pihû* |
+| مِن رُّوحِي *min rūḥī* | of My spirit | [[Lexicon/ܡܢ\|ܡܢ]] *min* + [[Lexicon/ܪܘܚܐ\|ܪܘܚܐ]] *rûḥâ* + [[Lexicon/-ܢܝ\|-ܢܝ]] *-nî* = *rûḥânî* |
+| فَقَعُوا لَهُۥ *fa-qaʿū lahu* | fall down before him | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܣܓܕ\|ܣܓܕ]] G plural imperative *sagədnâ* + [[Lexicon/ܠܗܘ\|ܠܗܘ]] *lihû* |
+| سَٰجِدِينَ *sājidīn* | prostrating | merged in *sagad* (see above) |
+
+With 38:71 this completes the parallel to [[Tanakh#Genesis 2:7]]: forming (*gabal*, Hebrew יָצַר), breathing into (*nafaḥ*, Hebrew נָפַח), and the animating substance — where the Bible has נִשְׁמַת חַיִּים "the breath of life" (*našmâtâ dal ḥayîyûtâ*), the Quran has مِن رُّوحِي "of My spirit" (*min rûḥânî*): God's own spirit where the Bible names the life-breath. [Genesis 2:7](https://www.sefaria.org/Genesis.2.7) · [Quran 15:29](https://quran.com/al-hijr/29) repeats the clause in the second person (*sawwaytuka*, *fīka*).
+
+## Al-Ḥijr
+
+### Quran 15:26
+
+وَلَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ مِن صَلْصَٰلٍۢ مِّنْ حَمَإٍۢ مَّسْنُونٍۢ
+
+*And indeed We created man from ringing clay, from black mud, molded.* [Arabic text](https://quran.com/al-hijr/26) · [Word-by-word analysis](https://corpus.quran.com/wordbyword.jsp?chapter=15&verse=26)
+
+**Middle Semitic draft:** ܘܦܥܠܢܐ ܗܠ ܐܕܡܐ ܡܢ ܛܝܢܐ ܡܓܘܒܠ
+
+*wa-paʿalnâ hal admâ min ṭînâ magûbal*
+
+The doubled material of the Arabic is simplified, by ruling: صَلْصَال and حَمَأ are not separately coined (candidate roots ܣ-ܠ-ܣ-ܠ, quadriliteral, cf. Hebrew צִלְצָל "cymbal", and Arabic-only ܚ-ܡ-ʾ, stay available), and the verse uses ܛܝܢܐ *ṭînâ* "clay" — the word the Quran itself uses at 32:7 and 38:71. The adjective مَّسْنُون "molded" is kept as the Gp participle *magûbal* of [[Lexicon/ܓܒܠ|ܓܒܠ]] *gabal* "form" (the user's choice): "from molded clay." *Wa-laqad* and خَلَقْنَا follow the [[Quran 20:55]] and [[Quran 21:105]] precedents: *wa-* with the emphasis left implicit, and ܦܥܠ *paʿal* for creation from a material.
+
+| Arabic | Meaning in the verse | Middle Semitic |
+| --- | --- | --- |
+| وَلَقَدْ *wa-laqad* | and indeed | [[Lexicon/ܘ\|ܘ]] *wa-*; emphasis implicit |
+| خَلَقْنَا *khalaqnā* | we created | [[Lexicon/ܦܥܠ\|ܦܥܠ]] G past 1pl *paʿalnâ* |
+| ٱلْإِنسَٰنَ *l-insāna* | man | [[Lexicon/ܗܠ\|ܗܠ]] *hal* + [[Lexicon/ܐܕܡܐ\|ܐܕܡܐ]] *admâ* |
+| مِن صَلْصَٰلٍ *min ṣalṣālin* | from ringing clay | [[Lexicon/ܛܝܢܐ\|ܛܝܢܐ]] *ṭînâ* (simplified; roots ܣ-ܠ-ܣ-ܠ and ܚ-ܡ-ʾ not coined) |
+| مِّنْ حَمَإٍ مَّسْنُونٍ *min ḥamʾin masnūnin* | from black mud, molded | [[Lexicon/ܓܒܠ\|ܓܒܠ]] Gp participle *magûbal* |
+
+## Āl ʿImrān
+
+### Quran 3:59
+
+إِنَّ مَثَلَ عِيسَىٰ عِندَ ٱللَّهِ كَمَثَلِ ءَادَمَ ۖ خَلَقَهُۥ مِن تُرَابٍۢ ثُمَّ قَالَ لَهُۥ كُن فَيَكُونُ
+
+*Indeed, the example of Jesus with God is like that of Adam: He created him from dust, then said to him "Be!" — and he was.* [Arabic text](https://quran.com/ali-imran/59) · [Word-by-word analysis](https://corpus.quran.com/wordbyword.jsp?chapter=3&verse=59)
+
+**Middle Semitic:** ܡܫܠܐ ܕܠ ܝܣܘܥ ܥܡ ܐܠܗ ܗܘܐ ܟܡܫܠܐ ܕܠ ܐܕܡܐ: ܦܥܠܗܘ ܡܢ ܥܦܪܐ، ܘܒܥܕ ܐܡܪ ܠܗܘ: «ܝܫ!» ܘܗܘ
+
+*mašlâ dal yəsûʿ ʿim allâh huwâ ki-mašlâ dal admâ: paʿalhû min ʿaprâ (?), wa-baʿad âmar lihû: "yîš!" wa-hô*
+
+مَثَل is [[Lexicon/ܡܫܠܐ|ܡܫܠܐ]] *mašlâ* "simile, parable" (Hebrew מָשָׁל, Arabic مَثَل) with the *dal* genitive in both halves; the noun subject takes the linker *huwâ*, as in the Shema ([[Tanakh#Deuteronomy 6:4]]). عِيسَى is [[Lexicon/ܝܣܘܥ|ܝܣܘܥ]] *yəsûʿ*, whose Arabic cognate row already carries عِيسَى; عِندَ ٱللَّهِ is *ʿim allâh* "with God". The emphasis of إِنَّ is left implicit, as *wa-laqad* was at [[Quran 21:105]]. خَلَقَهُ is *paʿalhû* per the 20:55 precedent; تُرَاب "dust" is ܥܦܪܐ *ʿaprâ* (user ruling: one dust word serves the Bible and the Qur'an; a *turâbâ* on Arabic-only ܬ-ܪ-ܒ was considered and declined). ثُمَّ is *wa-baʿad* "and after(wards)". كُن is the wishes ruling: the plain non-past *yîš* "let there be", exactly the MS rendering of Hebrew יְהִי at [[Tanakh#Genesis 1:3]] — God addresses the thing that does not yet exist, so the third-person wish stands for the Arabic imperative; فَيَكُونُ is *wa-hô*, and direct speech has no introducer, only the colon.
+
+| Arabic | Meaning in the verse | Middle Semitic |
+| --- | --- | --- |
+| إِنَّ *inna* | indeed | emphasis left implicit |
+| مَثَلَ عِيسَىٰ *mathala ʿīsā* | the example of Jesus | [[Lexicon/ܡܫܠܐ\|ܡܫܠܐ]] *mašlâ* + [[Lexicon/ܕܠ\|ܕܠ]] *dal* + [[Lexicon/ܝܣܘܥ\|ܝܣܘܥ]] *yəsûʿ* |
+| عِندَ ٱللَّهِ *ʿinda llāhi* | with God | [[Lexicon/ܥܡ\|ܥܡ]] *ʿim* + [[Lexicon/ܐܠܗ\|ܐܠܗ]] *allâh* |
+| كَمَثَلِ ءَادَمَ *ka-mathali ādama* | like that of Adam | [[Lexicon/ܟ\|ܟ]] *ki-* + *mašlâ dal* + [[Lexicon/ܐܕܡܐ\|ܐܕܡܐ]] *admâ*; linker [[Lexicon/ܗܘܐ\|ܗܘܐ]] *huwâ* |
+| خَلَقَهُۥ *khalaqahu* | he created him | [[Lexicon/ܦܥܠ\|ܦܥܠ]] G past 3m *paʿal* + [[Lexicon/-ܗܘ\|-ܗܘ]] *-hû* = *paʿalhû* |
+| مِن تُرَابٍ *min turābin* | from dust | [[Lexicon/ܥܦܪܐ\|ܥܦܪܐ]] *ʿaprâ* |
+| ثُمَّ *thumma* | then | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܒܥܕ\|ܒܥܕ]] *baʿad* |
+| قَالَ لَهُۥ *qāla lahu* | he said to him | [[Lexicon/ܐܡܪ\|ܐܡܪ]] G past 3m *âmar* + [[Lexicon/ܠܗܘ\|ܠܗܘ]] *lihû* |
+| كُن فَيَكُونُ *kun fa-yakūnu* | Be! and he was | [[Lexicon/ܝܫ\|ܝܫ]] *yîš* "let there be" + *wa-* + [[Lexicon/ܗܘ\|ܗܘ]] *hô* |
 
 ## Al-Anbiyāʾ
 

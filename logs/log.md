@@ -663,3 +663,74 @@ Append-only. Never edit past entries.
 - User ruling: بَشَر "a mortal" = extended ܒܫܪܐ *bašrâ* (flesh, skin; a mortal) — the Arabic branch's own extension of B-Š-R, with the drift documented in the entry's Notes row; Latin row got stress marks (ˈbaš.râ) as an edited entry.
 - Unflagged choices: خَالِقٌ = plain non-past 1sg *ʾapʿal* (no future particle ruling; Arabic participle of imminent act); الْمَلَائِكَة = regular plural *malâkîn*; single *anâ* for إِنِّي per 20:12/20:14.
 - Flagged forward: 38:72 needs an MS ruling on رُوح "spirit" when drafted; its proportioning clause completes the Genesis 2:7 parallel.
+
+
+## 2026-11-28 — Quran 15:26 and 3:59 (clay-verse set continued)
+- Added Quran 15:26 (new "## Al-Ḥijr" section) and 3:59 (new "## Āl ʿImrān" section) to Quran.md, both after Ṣād; Uthmani texts verified from alquran.cloud. The clay set now runs 32:7, 38:71, 15:26, 3:59.
+- 15:26 draft: *wa-paʿalnâ hal admâ min ṭînâ magûbal*. User ruling: simplify صَلْصَال + حَمَأ to ṭînâ (candidate roots ܣ-ܠ-ܣ-ܜ quadriliteral, cf. Hebrew צִלְצָל "cymbal", and Arabic-only ܚ-ܡ-ʾ, stay available); مَّسْنُون = magûbal, Gp participle of the new ܓܒܠ gabal.
+- 3:59 draft: *mašlâ dal yəsûʿ ʿim allâh huwâ ki-mašlâ dal admâ: paʿalhû min ʿaprâ (?), wa-baʿad âmar lihû: "yîš!" wa-hô*. Unflagged defaults: إنَّ emphasis implicit (21:105 precedent); مَثَل = existing ܡܫܠܐ mašlâ (M-Š-L); عند = ʿim; ثُمَّ = wa-baʿad; noun subject takes linker huwâ (Shema ruling); كُن فَيَكُونُ = yîš + wa-hô per the wishes ruling and Genesis 1:3 precedent (Hebrew יְהִי), no introducer for direct speech.
+- OPEN, user asked for the full possibility set: the dust word for تُرَاب. Draft currently uses ʿaprâ marked provisional (؟). Possibilities to present: coin turâbâ on Arabic-only ܬ-ܪ-ܒ (register split: Qur'anic vs biblical dust, bašrâ-style) vs use ʿaprâ for both; rejected: ghubār (غ-ب-ر) collides with gabrâ "man", and ṭînâ means clay not dust.
+
+
+## 2026-11-28 — Dust ruling: ʿaprâ for the Quran too
+- User ruled: Q 3:59's تُرَاب "dust" = existing ܥܦܪܐ *ʿaprâ*; one dust word serves Bible and Qur'an. The *turâbâ* coinage on Arabic-only ܬ-ܪ-ܒ was considered and declined (no root page made). Q 3:59 finalized in Quran.md: provisional marker removed, label now "Middle Semitic".
+- The clay-verse set (32:7, 38:71, 15:26, 3:59) is complete except the deferred 38:72 (needs the رُوح "spirit" ruling; candidates: extend ܪܘܚ *rûḥ* "wind/breath" or ܢܦܣܐ *napsâ*, per Hebrew רוּחַ/Aramaic ܪܘܚܐ polysemy).
+
+
+## 2026-11-28 — Quran 38:72 (formed, breathed, prostrate)
+- Added Quran 38:72 to Quran.md after 38:71. Uthmani text verified from alquran.cloud. Draft: *wa-mêtê gabaltûhû wa-nafaḥtû pihû min rûḥânî — wa-sagədnâ lihû!*
+- Correction: the earlier note that رُوح "spirit" would need an MS ruling was wrong — ܪܘܚܐ *rûḥâ* has glossed "wind, spirit" since 2026-10-28 (same list-form gloss grep miss as ܛܝܢܐ). The 38:71 forward note now points to 38:72. "My spirit" = *rûḥânî* (suffix on the lexical form, napsâhû precedent).
+- سَوَّيْتُهُ = *gabaltûhû* (G of the new ܓܒܠ gabal, the Genesis 2:7 verb; D of ܟܘܢ kôn "form, constitute" was available). نَفَخْتُ فِيهِ = *nafaḥtû pihû* (fīhi → pihû, 20:55 precedent). فَقَعُوا لَهُ سَاجِدِينَ merged into *wa-sagədnâ lihû* — ܣܓܕ sagad is the exact S-G-D cognate of سَجَدَ (Exodus 20:5 *tasgad*).
+- The entry closes the Genesis 2:7 parallel: form + breath + animating substance (Bible: našmâtâ dal ḥayîyûtâ; Quran: min rûḥânî). Q 15:29 repeats the clause in the 2nd person (*sawwaytuka*, *fīka*) — noted for a future entry.
+- Verification tooling note: ROM-based spell-checking must keep matres (w/y/ʾ) for î/û/â/ê/ô; ASCII-only vowel skipping false-alarms on them.
+
+
+## 2026-11-28 — todoideas.md trimmed
+- Removed the done items: Genesis 2:7 (completed today) and Psalm 1:1 (already in Tanakh.md). The stress-test bullet now names only Genesis 22:2. Left as-is: Exodus 20:2–17 (only 20:1–5 done — could be trimmed to 20:6–17) and Genesis 3:19 (only its Qur'anic parallel 20:55 is done).
+
+
+## 2026-11-28 — Genesis 3:19 (dust you are, and to dust you shall return)
+- Added Genesis 3:19 to Tanakh.md after Genesis 2:7. Peshitta from peshitta.eu, Van Dyke Arabic verified from getBible, Hebrew checked against Klein/BDB/Jastrow via the Sefaria API. Verse: *bi-ʿarqâ dal ʾânpîkâ tâkal laḥmâ, ʿad an tašûv li-hal arṣâ, ʿalʾan minhâ lûqaḥtâ, ʿalʾan ʿaprâ antâ, wa-li-ʿaprâ tašûv*.
+- User rulings, three coinages: ܥܪܩܐ *ʿarqâ* "sweat" on the Arabic-only root ܥ-ܪ-ܩ (as ḥaqad; Hebrew זֵעָה is a hapax at this very verse per Klein, Syriac ܕܘܥܬܳܐ a different root); ܠܚܡ laḥmâ on ܠ-ܚ-ܡ, pan-Semitic root (Hebrew לֶחֶם, Syriac ܠܚܡܐ, Arabic لَحْم "meat"; bread sense 2-1 over Arabic-only خبز); verb ܠܩܚ *laqaḥ* "to take" as a Hebrew-only root (user's choice over Aramaic ܢܣܒ — the Peshitta's own word — and Arabic أخذ; G/Gp stems per generator, others absent pending OK). Root pages ܥ-ܪ-ܩ, ܠ-ܚ-ܡ, ܠ-ܩ-ܚ.
+- "Sweat of your brow" = *bi-ʿarqâ dal ʾânpîkâ*: ʾânpîkâ is the dual of ܐܢܦܐ "nose" + 2ms (user ruling; the exact Hebrew idiom, אַפֶּיךָ being the nose-dual; Arabic Bible "face", Peshitta plural-of-nose). bi- instrument = unruled extended use.
+- ʿad an tašûv (finite until clause, Hadith ruling); ʿaprâ antâ with no copula (pronoun-subject rule); minhâ from Q 20:55's entry. Genesis 3:19 removed from todoideas.md (list renumbered 2,3,4); the verse's Qur'anic parallel Q 20:55 is cross-linked and already drafted.
+- Glitch-char watch: the laḥmâ file was written with U+070C in place of ܡ (4×) and a corrupted filename; renamed and fixed via Python. All files now verified clean against ROM.
+
+
+## 2026-11-28 — Genesis 22:2 (the binding of Isaac)
+- Added Genesis 22:2 to Tanakh.md after Genesis 3:19; Peshitta from peshitta.eu, Van Dyke Arabic verified from getBible. Verse: *wa-âmar: "ləqəḥ bênkâ waḥîdkâ, lîd ḥəbabtâ — ʾisḥâq — wa-həlak li-hal arṣâ dal môriyâ, wa-šaʿlêhû tammân li-ʿlâtâ, ʿal waḥad men hal ṭûrîn, lîd ʾâmar likâ!"*
+- User rulings: mountain = ܛܘܪܐ *ṭûrâ* on ܛ-ܘ-ܪ (Syriac + Qur'anic ṭūr + Sabaic; ܓ-ܒ-ܠ kept for "form"); "there" = coin ܬܡܐܢ *tammân* on new root ܬ-ܡ-ܢ (Hebrew שָׁם, Aramaic ܬܡܢ, Arabic ثَمَّ); derived pair approved: ܘܚܝܕ *waḥîd* "only" on existing ܘ-ܚ-ܕ (root of waḥad; same formation as Van Dyke's وَحِيدَكَ) + ܥܠܐܬܐ *ʿlâtâ* "burnt offering" on existing ܥ-ܠ-ܝ (the thing that goes up; Arabic Bible has محرقة from حرق).
+- No new word needed for "offer up": C imperative of ܥܠܝ *ʿəlê* already glosses "to offer up" — *šaʿlêhû*. "Go" = G imperative *həlak* of hîllak. "Take" = first imperative of the new laqaḥ. נָא "please" left implicit (laqad precedent). ʾisḥâq and môriyâ ad hoc names (isrâ'êl precedent); the Peshitta reads "the land of the Amorites" (ܕܳܐܡܽܘܪ̈ܳܝܶܐ) — noted.
+- Mater-consistency corrections during verification (ROM audit of the MS line): ʿlâtâ respelled ܥܠܐܬܐ and tammân ܬܡܐܢ (medial â takes aleph; entries renamed, root pages and Tanakh updated); wa-šaʿlêhû gained its yod (ܫܥܠܝܗܘ); ʾisḥâq fixed from ܐܚܣܚܩ to ܐܝܣܚܩ; likâ written ܠܟܐ without yod per the existing entry (Exodus 20:2).
+- Genesis 22:2 removed from todoideas.md (list now 3,4); the stress-test pair with Psalm 1:1 is complete. Remaining on the ranked list: Exodus 20:6–17, Exodus 3:14, Deuteronomy 6:5, Psalm 23, Psalm 37:11, Isaiah 2:4, Ecclesiastes 3:1, Proverbs 1:7.
+
+
+## 2026-11-29 — Request particles ruled out (na / lū)
+- User asked about Hebrew נָא "please" (Arabic has no cognate; nearest are halumma for urgency and min faḍlik / law samaḥt periphrases for politeness; the Peshitta usually drops na). Ruling, now documented in Morphosyntax 'Wishes and commands': no request particles — nothing follows the imperative, MS has no word for "please", politeness is periphrasis or context; a future compact politeness word would be an unrooted interjection like ܝܐ yâ. The grammar-rulings memory is updated to match; Gen 22:2 already leaves na implicit.
+
+
+## 2026-11-29 — Exodus 3:14 (ehyeh asher ehyeh)
+- Added Exodus 3:14 to Tanakh.md at the head of the Shemot section (before 20:1). Peshitta from peshitta.eu, Van Dyke verified from getBible. Verse: *wa-âmar êlhâ li-mûšâ: "anâ lîd anâ." wa-âmar: "ki-hazâ tâmar li-bênîn dal isrâ'êl: huwâ ârsalnî lakûm!"*
+- User rulings: (1) the Name by pronoun predication — *anâ lîd anâ* "I [am] who I [am]" (the present-equality strategy, chosen over transliterating like the Peshitta ܐܰܗܝܰܗ ܐܰܫܪܰܗܝܰܗ and the Van Dyke أَهْيَهِ ٱلَّذِي أَهْيَهْ, both of which keep the Hebrew sound); v14b carries the name as the third-person pronoun *huwâ ârsalnî* "HE sent me". (2) "send" = the Arabic-only quadriliteral ܐܪܣܠ *ʾârsal* (user's ruling on Qur'anic رَسُول resonance, over the branch-count winner š-l-ḥ; Peshitta š-d-r noted). Hand-built entry (the stem generator does not do quadriliterals): G/Gp only, ʾâkal-style aleph fusion, future coinage rasûl "messenger" noted.
+- "Thus" = *ki-hazâ* (clitic ki- + hazâ — same formation as Van Dyke هَكَذَا), no coinage. mûšâ/isrâ'êl ad hoc; lakûm fused.
+- Verification found the kihyâ glitch had propagated into the hazâ table link (ḥ for z in target and display) — fixed; the huwâ display doubling fixed. ROM audit confirms the MS line.
+- Exodus 3:14 removed from todoideas.md; ranked list now begins Exodus 20:6–17, Deuteronomy 6:5, Psalm 23, Psalm 37:11, Isaiah 2:4, Ecclesiastes 3:1, Proverbs 1:7.
+
+
+## 2026-11-29 — Exodus 20:6 (kindness to thousands)
+- Added Exodus 20:6 to Tanakh.md after 20:5; the 20:5–6 sentence is now complete. Peshitta from peshitta.eu, Van Dyke verified from getBible. Verse: *wa-lîd yapʿal ḥasnûtâ li-ʾalafîn, li-hal maḥbəbînnî wa-li-hal manṭarîn dal puqdânînnî*.
+- User rulings: חֶסֶד = ܚܣܝܢܘܬܐ *ḥasnûtâ*, abstract of the stative ܚܣܝܢ *ḥasîn* with -ûtâ — the same root and pattern as the Van Dyke's إِحْسَان *iḥsān* (ḥesed's covenant-loyalty nuance flagged, not separately coined); שָׁמַר = ܢܛܪ *naṭar* on the Northwest root ܢ-ܛ-ܪ (Peshitta's word; ḥaqad entry already documents N-Ṭ-R "keep" in the grudge sense), G/Gp stems via generator. Also coined by default (memory's plan): ܦܘܩܕܢܐ *puqdânâ* "commandment" on the D stem of paqad — ʾamrâ stays the plain "order".
+- 20:5↔20:6 symmetry: *li-hal maḥbəbînnî* "those who love me" mirrors *li-hal mašnaʾînnî* "those who hate me"; the Van Dyke's مُحِبِّيَّ is the same ḥ-b-b root. "My commandments" = *puqdânînnî* (plural + 1cs). The Peshitta/Van Dyke "thousands of generations/lovers" reading noted; MS keeps the Hebrew plain.
+- Open: 20:7–17 next (most vocabulary already exists: name (lâ tâmar...), Sabbath words, kill/steal/adultery coinages pending).
+
+
+## 2026-11-29 — Verse-creation workflow feedback
+- User: draft the verse first with `?` marks for gaps (the convention Tanakh.md's header already declares), then discuss and rule from the draft; the mid-creation AskUserQuestion interviews feel rushed. Recorded as a durable feedback memory ([[feedback-verse-creation-workflow]], indexed in memory-index.md); applies to all future Tanakh/Quran verse sessions. Nothing retroactive — 20:6's content stands.
+
+
+## 2026-11-29 — Exodus 20:7 (the name in vain)
+- First run of the new draft-first workflow ([[feedback-verse-creation-workflow]]): the section went on the page as a draft with `?` blanks and candidates, the user ruled from the draft (1) ܫܡܐ *šâmâ* "name" on the unanimous root ܫ-ܡ-ʾ, (2) *bi-baṭlûtâ* "in vain" (manner-adverb ruling on existing baṭal), (3) D of ܙܟܐ 2 *zakâ* on z-k-ʾ for "acquit" — then the blanks were filled and the draft finalized. Verse: *lâ tôbal šâmâ dal adônî êlahkâ bi-baṭlûtâ, ʿalʾan lâ yazîkkâ adônî lîd yôbal šâmâhû bi-baṭlûtâ*.
+- Coined: ܫܡܐ *šâmâ* + root page ܫ-ܡ-ܐ; ܒܛܠܘܬܐ *baṭlûtâ* abstract on baṭal (bi-baṭlûtâ = "in vain"); ܙܟܐ 2 *zakâ* (generator; G/D/Dp, others absent pending OK) + root page ܙ-ܟ-ܐ. Note the generator's D of z-k-ʾ is *zîkkâ / yazîkkâ*, not the Peshitta's zakkē — the draft's *yazakkê* was corrected to *yazîkkâ*.
+- "Bear the name" kept literally with existing wôbal; the Peshitta's "swear" and Van Dyke's "utter" replacements noted.
+- Housekeeping: new root pages must use the Syriac aleph ܐ (U+0710) in the page name, not the latin ʾ — the generator strips the Root row's dashes and breaks on a latin letter (fixed during this session: renamed ܫ-ܡ-ʾ→ܫ-ܡ-ܐ, ܙ-ܟ-ʾ→ܙ-ܟ-ܐ).
+- Open: 20:8–17.
