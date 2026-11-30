@@ -247,7 +247,9 @@ The Qur'an retells the story at [37:102–107](https://quran.com/saffat/102) (th
 
 ## Shemot
 
-### Exodus 3:14
+### Exodus 3
+
+#### Exodus 3:14
 
 וַיֹּאמֶר אֱלֹהִים אֶל־מֹשֶׁה אֶהְיֶה אֲשֶׁר אֶהְיֶה וַיֹּאמֶר כֹּה תֹאמַר לִבְנֵי יִשְׂרָאֵל אֶהְיֶה שְׁלָחַנִי אֲלֵיכֶם
 
@@ -280,7 +282,9 @@ The name אֶהְיֶה is rendered by pronoun predication, the user's ruling: *
 
 The parallel scene is drafted at [[Quran 20:11]]–[[Quran 20:14]], where the Qur'an has God answer the same question with a self-identification instead of a name: إِنِّي أَنَا رَبُّكَ — MS *anâ rabbâkâ*. [Hebrew Exodus 3:14](https://www.sefaria.org/Exodus.3.14) · [Syriac Exodus 3:14](https://www.peshitta.eu/ot/exodus/3.html)
 
-### Exodus 20:1
+### Exodus 20
+
+#### Exodus 20:1
 
 וַיְדַבֵּר אֱלֹהִים אֵת כָּל־הַדְּבָרִים הָאֵלֶּה לֵאמֹר
 
@@ -310,7 +314,7 @@ Every word is an existing MS entry. The generic speech verb is the plain ܐܡܪ 
 | הָאֵלֶּה 'these' | هَذِهِ | ܗܠܝܢ | [[Lexicon/ܗܙܐ\|ܗܙܐ]] plural *hazîn* |
 | לֵאמֹר 'saying' | قَائِلًا | — | — (none: not translated; MS has no infinitive construct) |
 
-### Exodus 20:2
+#### Exodus 20:2
 
 אָנֹכִי יְהוָה אֱלֹהֶיךָ אֲשֶׁר הוֹצֵאתִיךָ מֵאֶרֶץ מִצְרַיִם מִבֵּית עֲבָדִים
 
@@ -341,7 +345,7 @@ Every word is an existing MS entry. "Brought out" is the causative C stem of ܐ�
 | מִצְרַיִם 'Egypt' | مِصْرَ | ܡܨܪܝܢ | [[Lexicon/ܡܨܪ\|ܡܨܪ]] *miṣar* |
 | מִבֵּית עֲבָדִים 'from the house of slaves' | مِنْ بَيْتِ ٱلْعُبُودِيَّةِ | ܡܢ ܒܝܬ ܥܒܕܘܬܐ | *min* + [[Lexicon/ܒܝܬܐ\|ܒܝܬܐ]] *bêtâ* + *dal* + [[Lexicon/ܥܒܕܐ\|ܥܒܕܐ]] plural *ʿabdîn* |
 
-### Exodus 20:3
+#### Exodus 20:3
 
 לֹא יִהְיֶה לְךָ אֱלֹהִים אֲחֵרִים עַל־פָּנָי
 
@@ -369,7 +373,7 @@ Every word is an existing MS entry. "Before me" is the long preposition ܩܕܡ *
 | אֲחֵרִים 'other'                     | أُخْرَى     | ܐܚܪܢܝܢ   | [[Lexicon/ܐܚܪܐ\|ܐܚܪܐ]] plural *ʾaḥêrîn*                                     |
 | עַל־פָּנָי 'before me'               | أَمَامِي    | ܠܒܪ ܡܢܝ  | [[Lexicon/ܩܕܡܢܝ\|ܩܕܡܢܝ]] *qadamnî*, [[Lexicon/ܩܕܡ\|ܩܕܡ]] + [[Lexicon/-ܢܝ\|-ܢܝ]] |
 
-### Exodus 20:4
+#### Exodus 20:4
 
 לֹא־תַעֲשֶׂה לְךָ פֶסֶל וְכָל־תְּמוּנָה אֲשֶׁר בַּשָּׁמַיִם מִמַּעַל וַאֲשֶׁר בָּאָרֶץ מִתָּחַת וַאֲשֶׁר בַּמַּיִם מִתַּחַת לָאָרֶץ
 
@@ -402,7 +406,7 @@ Every word is an existing MS entry. "Make" is ܦܥܠ *paʿal* (Hebrew עָשָׂ
 | בַּמַּיִם 'in the water' | فِي ٱلْمَاءِ | ܒܡܝܐ | [[Lexicon/ܦ\|ܦ]] *pi-* + [[Lexicon/ܗܠ\|ܗܠ]] *hal* + [[Lexicon/ܡܝܐ\|ܡܝܐ]] *mayâ* |
 | מִתַּחַת לָאָרֶץ 'under the earth' | مِنْ تَحْتِ ٱلْأَرْضِ | ܠܬܚܬ ܡܢ ܐܪܥܐ | [[Lexicon/ܬܚܬ\|ܬܚܬ]] *taḥat* + [[Lexicon/ܗܠ\|ܗܠ]] *hal* + [[Lexicon/ܐܪܨܐ\|ܐܪܨܐ]] *arṣâ* |
 
-### Exodus 20:5
+#### Exodus 20:5
 
 לֹא־תִשְׁתַּחֲוֶה לָהֶם וְלֹא תָעָבְדֵם כִּי אָנֹכִי יְהוָה אֱלֹהֶיךָ אֵל קַנָּא פֹּקֵד עֲוֺן אָבֹת עַל־בָּנִים עַל־שִׁלֵּשִׁים וְעַל־רִבֵּעִים לְשֹׂנְאָי
 
@@ -435,7 +439,7 @@ Every word is an existing MS entry. "Make" is ܦܥܠ *paʿal* (Hebrew עָשָׂ
 | וְעַל־רִבֵּעִים 'and upon the fourth' | وَٱلرَّابِعِ | ܘܥܠ ܐܪܒܥܐ ܕܪܝܢ | ܘܥܠ + ܗܠ [[Lexicon/ܕܘܪܐ\|ܕܘܪܐ]] ܗܠ [[Lexicon/ܪܒܝܥܐ\|ܪܒܝܥܐ]] *hal dôrâ hal ravîʿâ* |
 | לְשֹׂנְאָי 'of those who hate me' | مِنْ مُبْغِضِيَّ | ܠܣܢܐܝ | [[Lexicon/ܠ-\|ܠ-]] *li-* + *hal* + [[Lexicon/ܫܢܐ\|ܫܢܐ]] masculine plural G participle *mašnaʾîn* + object suffix *-nî* |
 
-### Exodus 20:6
+#### Exodus 20:6
 
 וְעֹשֶׂה חֶסֶד לַאֲלָפִים לְאֹהֲבַי וּלְשֹׁמְרֵי מִצְוֺתָי
 
@@ -463,7 +467,7 @@ The sentence begun at 20:5 continues: *wa-lîd yapʿal* "and who does", with ܦ�
 | לְאֹהֲבַי 'to those who love me' | مِنْ مُحِبِّيَّ | ܠܖ̈ܳܚܡܰܝ | *li-hal* + [[Lexicon/ܚܒܒ\|ܚܒܒ]] G participle plural *maḥbəbîn* + [[Lexicon/-ܢܝ\|-ܢܝ]] *-nî* = *maḥbəbînnî* (cf. [[Tanakh#Exodus 20:5]] *mašnaʾînnî*) |
 | וּלְשֹׁמְרֵי מִצְוֺתָי 'and to keepers of my commandments' | وَحَافِظِي وَصَايَايَ | ܘܰܠܢܳܛܖ̈ܰܝ ܦܽܘܩܕ̈ܳܢܰܝ | *wa-li-hal* + [[Lexicon/ܢܛܪ\|ܢܛܪ]] G participle plural *manṭarîn* + [[Lexicon/ܕܠ\|ܕܠ]] *dal* + [[Lexicon/ܦܘܩܕܢܐ\|ܦܘܩܕܢܐ]] plural *puqdânîn* + *-nî* = *puqdânînnî* |
 
-### Exodus 20:7
+#### Exodus 20:7
 
 לֹא תִשָּׂא אֶת־שֵׁם־יְהוָה אֱלֹהֶיךָ לַשָּׁוְא כִּי לֹא יְנַקֶּה יְהוָה אֵת אֲשֶׁר־יִשָּׂא אֶת־שְׁמוֹ לַשָּׁוְא
 
@@ -495,7 +499,245 @@ The draft kept the Hebrew's own image — *lâ tôbal* "you shall not bear/carry
 | אֶת־שְׁמוֹ 'his name' | بِٱسْمِهِ | ܒܰܫܡܶܗ | *šâmâ* + [[Lexicon/-ܗܘ\|-ܗܘ]] *-hû* = *šâmâhû* |
 | לַשָּׁוְא 'in vain' | بَاطِلًا | ܒܕܰܓܳܠܽܘܬܳܐ | *bi-baṭlûtâ* |
 
-## Vayikra## Vayikra
+#### Exodus 20:8
+
+זָכוֹר אֶת־יוֹם הַשַּׁבָּת לְקַדְּשׁוֹ
+
+*Remember the day of the Sabbath, to sanctify it.*
+
+**Middle Semitic:** ܙܟܪ! ܗܠ ܝܘܡܐ ܕܠ ܗܠ ܫܒܬܐ، ܠܠܩܝܕܣܗܘ
+
+*zəkar! hal yômâ dal hal šabtâ, li-laqîddas-hû*
+
+**Aramaic (Syriac Peshitta):** ܐܶܬܕܰܟܪ ܝܰܘܡܳܐ ܕܫܰܒܬܳܐ ܠܰܡܩܰܕܳܫܽܘܬܶܗ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
+
+**Arabic (Smith–Van Dyck):** اُذْكُرْ يَوْمَ ٱلسَّبْتِ لِتُقَدِّسَهُ ([getBible](https://api.getbible.net/v2/arabicsv/2/20.json))
+
+*"Remember the day of the Sabbath to sanctify it."*
+
+*zəkar!* is the G imperative of the existing ܙܟܪ *zakər* "to remember" — and the Van Dyke's اُذْكُرْ *udhkur* is the same root (Arabic ذ-ك-ר, the chart spelling of one PS root). "The day of the Sabbath" is *hal yômâ dal hal šabtâ*, the doubled article as at [[Tanakh#Exodus 20:5]]; *šabtâ* is the new [[Lexicon/ܫܒܬܐ|ܫܒܬܐ]] on the unanimous root (Hebrew שַׁבָּת, Qur'anic Arabic ٱلسَّبْت, Syriac ܫܒܬܐ; feminine per the Hebrew and Syriac). "To sanctify it" is *li-laqîddas-hû* — the D infinitive of the stative ܩܕܝܣ *qadîs* "to be holy" (D "to sanctify") with *li-* and the 3ms suffix, the same construction as [[Quran 20:14]] *li-lazkar-nî*. The Peshitta's ܐܶܬܕܰܟܪ is the passive "be remembered", the read-alike of the same root.
+
+| Hebrew | Arabic | Aramaic | Middle Semitic |
+| --- | --- | --- | --- |
+| זָכוֹר 'remember!' | اُذْكُرْ | ܐܶܬܕܰܟܪ | [[Lexicon/ܙܟܪ\|ܙܟܪ]] G imperative m *zəkar* |
+| אֶת־יוֹם הַשַּׁבָּת 'the day of the Sabbath' | يَوْمَ ٱلسَّبْتِ | ܝܰܘܡܳܐ ܕܫܰܒܬܳܐ | [[Lexicon/ܗܠ\|ܗܠ]] *hal* + [[Lexicon/ܝܘܡܐ\|ܝܘܡܐ]] *yômâ* + [[Lexicon/ܕܠ\|ܕܠ]] *dal* + *hal* + [[Lexicon/ܫܒܬܐ\|ܫܒܬܐ]] *šabtâ* |
+| לְקַדְּשׁוֹ 'to sanctify it' | لِتُقَدِّسَهُ | ܠܰܡܩܰܕܳܫܽܘܬܶܗ | [[Lexicon/ܠ-\|ܠ-]] *li-* + [[Lexicon/ܩܕܝܣ\|ܩܕܝܣ]] D infinitive *laqîddas* + [[Lexicon/-ܗܘ\|-ܗܘ]] *-hû* = *li-laqîddas-hû* |
+
+#### Exodus 20:9
+
+שֵׁשֶׁת יָמִים תַּעֲבֹד וְעָשִׂיתָ כָּל־מְלַאכְתֶּךָ
+
+*Six days you shall work, and do all your work.*
+
+**Middle Semitic:** ܣܝܫܬܐ ܝܘܡܝܢ ܬܥܒܕ، ܘܬܦܥܠ ܟܘܠ ܥܒܕܐܟܐ
+
+*sêšatâ yômîn taʿbad, wa-tapʿal kôl ʿabdâkâ*
+
+**Aramaic (Syriac Peshitta):** ܫܬܳܐ ܝܰܘܡܺܝ̈ܢ ܬܶܦܠܽܘܚ. ܘܬܶܥܒܶܕ ܟܽܠ ܥܒܳܕܳܟ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
+
+**Arabic (Smith–Van Dyck):** سِتَّةَ أَيَّامٍ تَعْمَلُ وَتَصْنَعُ جَمِيعَ عَمَلِكَ ([getBible](https://api.getbible.net/v2/arabicsv/2/20.json))
+
+*"Six days you shall work and make all your labor."*
+
+*sêšatâ* is the numeral ܣܝܫܐ *sêšâ* in its masculine-noun form (the chiastic agreement rule — *yômîn* is masculine), as in the Hebrew שֵׁשֶׁת; *taʿbad* is the 2ms non-past of ܥܒܕ *ʿabad* "work, serve"; *wa-tapʿal* is the plain non-past as future; *kôl* "all". "Your work" is *ʿabdâkâ*, the new [[Lexicon/ܥܒܕܐ 2|ܥܒܕܐ 2]] *ʿabdâ* "work" on ʿ-b-d with *-kâ* — the user's labor-word ruling of 2026-11-29: ʿ-b-d is general work (as the Peshitta's ܥܒܳܕܳܐ), ʿ-m-l is toil, m-l-ʾ-k is send/angel, p-l-ḥ agricultural labor. The Hebrew's fronted "six days" is kept, as at [[Quran 20:55]].
+
+| Hebrew | Arabic | Aramaic | Middle Semitic |
+| --- | --- | --- | --- |
+| שֵׁשֶׁת יָמִים 'six days' | سِتَّةَ أَيَّامٍ | ܫܬܳܐ ܝܰܘܡܺܝ̈ܢ | [[Lexicon/ܣܝܫܐ\|ܣܝܫܐ]] masculine form *sêšatâ* + [[Lexicon/ܝܘܡܐ\|ܝܘܡܐ]] plural *yômîn* |
+| תַּעֲבֹד 'you shall work' | تَعْمَلُ | ܬܶܦܠܽܘܚ | [[Lexicon/ܥܒܕ\|ܥܒܕ]] non-past 2m *taʿbad* |
+| וְעָשִׂיתָ כָּל־מְלַאכְתֶּךָ 'and do all your work' | وَتَصْنَعُ جَمِيعَ عَمَلِكَ | ܘܬܶܥܒܶܕ ܟܽܠ ܥܒܳܕܳܟ | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܦܥܠ\|ܦܥܠ]] non-past 2m *tapʿal* + [[Lexicon/ܟܘܠ\|ܟܘܠ]] *kôl* + [[Lexicon/ܥܒܕܐ 2\|ܥܒܕܐ 2]] *ʿabdâ* + [[Lexicon/-ܟܐ\|-ܟܐ]] *-kâ* = *ʿabdâkâ* |
+
+#### Exodus 20:10
+
+וְיוֹם הַשְּׁבִיעִי שַׁבָּת לַיהוָה אֱלֹהֶיךָ לֹא־תַעֲשֶׂה כָל־מְלָאכָה אַתָּה וּבִנְךָ־וּבִתֶּךָ וְעַבְדְּךָ וַאֲמָתֶךָ וּבְהֶמְתֶּךָ וְגֵרְךָ אֲשֶׁר בִּשְׁעָרֶיךָ
+
+*But the seventh day is a Sabbath to the LORD your God: you shall not do any work — you, nor your son, nor your daughter, nor your slave, nor your maidservant, nor your cattle, nor your sojourner who is within your gates.*
+
+**Middle Semitic:** ܘܗܠ ܝܘܡܐ ܗܠ ܣܒܝܥܐ ܗܘܐ ܫܒܬܐ ܠܐܕܘܢܝ ܐܝܠܗܟܐ: ܠܐ ܬܦܥܠ ܟܘܠ ܥܒܕܐ — ܐܢܬܐ، ܘܒܝܢܟܐ ܘܒܝܢܬܟܐ، ܘܥܒܕܐܟܐ ܘܐܡܬܐܟܐ، ܘܒܗܝܡܐܟܐ، ܘܓܝܪܐܟܐ ܠܝܕ ܝܫ ܦܝ-ܒܐܒܝܟܐ
+
+*wa-hal yômâ hal savîʿâ huwâ šabtâ li-adônî êlahkâ: lâ tapʿal kôl ʿabdâ — antâ, wa-bênkâ wa-bênatkâ, wa-ʿabdâkâ wa-ʾamtâkâ, wa-bahîmâkâ, wa-gêrâkâ lîd yiš pi-bâbîkâ*
+
+**Aramaic (Syriac Peshitta):** ܘܝܰܘܡܳܐ ܫܒܺܝܥܳܝܳܐ ܫܰܒܬܳܐ ܠܡܳܪܝܳܐ ܐܰܠܳܗܳܟ. ܠܳܐ ܬܶܥܒܶܕ ܟܽܠ ܥܒܳܕ. ܐܰܢ̱ܬ. ܘܰܒܪܳܟ. ܘܒܰܪܬܳܟ. ܘܥܰܒܕܳܟ. ܘܰܐܡܬܳܟ. ܘܰܒܥܺܝܪܳܟ. ܘܬܰܘܬܳܒܳܐ ܕܰܒܩܽܘܖ̈ܝܳܟ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
+
+**Arabic (Smith–Van Dyck):** وَأَمَّا ٱلْيَوْمُ ٱلسَّابِعُ فَفِيهِ سَبْتٌ لِلرَّبِّ إِلَٰهِكَ. لَا تَصْنَعْ عَمَلًا مَّا أَنْتَ وَٱبْنُكَ وَٱبْنَتُكَ وَعَبْدُكَ وَأَمَتُكَ وَبَهِيمَتُكَ وَنَزِيلُكَ ٱلَّذِي دَاخِلَ أَبْوَابِكَ ([getBible](https://api.getbible.net/v2/arabicsv/2/20.json))
+
+The noun sentence takes the linker *huwâ* (as the Shema, [[Tanakh#Deuteronomy 6:4]]). "Seventh" is the new [[Lexicon/ܣܒܝܥܐ|ܣܒܝܥܐ]] *savîʿâ*, the ordinal on the existing numeral ܣܒܥܐ *sabʿâ* "seven" in the *qatîl* pattern of [[Lexicon/ܫܠܝܫܐ]] "third". *lâ tapʿal kôl ʿabdâ* "you shall not do any work" per [[Tanakh#Exodus 20:9]]; *antâ*; *bênkâ* "your son" and *bênatkâ* "your daughter" (the existing ܒܝܢܬܐ *bênatâ*, which keeps its construct stem before suffixes like the kinship nouns); *ʿabdâkâ* "your slave"; "your maidservant" is *ʾamtâkâ*, the new [[Lexicon/ܐܡܬܐ 2|ܐܡܬܐ 2]] on ʾ-m-t — the word of all three branches (the Van Dyke's أَمَة), homograph 2 of ܐܡܬܐ *ʾummatâ* "nation"; *bahîmâkâ* "your cattle" (existing ܒܗܝܡܐ); "your sojourner" is *gêrâkâ*, the new [[Lexicon/ܓܝܪܐ|ܓܝܪܐ]] on g-y-r (Hebrew גֵּר, Syriac ܓܝܪܐ) — with Arabic جَار *jār* "neighbor" as its wāw-middle byform, the memory hook for Arabic readers; and "within your gates" is *pi-bâbîkâ*, the new [[Lexicon/ܒܐܒܐ|ܒܐܒܐ]] *bâbâ* "gate" (Arabic بَاب + Syriac ܒܐܒܐ — the user's ruling on cross-language traction) with the clitic *pi-* and the plural construct with *-kâ*. The relative *lîd yiš* "who is" uses the existence particle, as at [[Tanakh#Exodus 20:4]].
+
+| Hebrew | Arabic | Aramaic | Middle Semitic |
+| --- | --- | --- | --- |
+| וְיוֹם הַשְּׁבִיעִי 'and the seventh day' | وَٱلْيَوْمُ ٱلسَّابِعُ | ܘܝܰܘܡܳܐ ܫܒܺܝܥܳܝܳܐ | [[Lexicon/ܘ\|ܘ]] *wa-* + *hal* + [[Lexicon/ܝܘܡܐ\|ܝܘܡܐ]] + *hal* + [[Lexicon/ܣܒܝܥܐ\|ܣܒܝܥܐ]] *savîʿâ* + [[Lexicon/ܗܘܐ\|ܗܘܐ]] *huwâ* |
+| שַׁבָּת לַיהוָה אֱלֹהֶיךָ 'a Sabbath to the LORD your God' | سَبْتٌ لِلرَّبِّ إِلَٰهِكَ | ܫܰܒܬܳܐ ܠܡܳܪܝܳܐ ܐܰܠܳܗܳܟ | [[Lexicon/ܫܒܬܐ\|ܫܒܬܐ]] *šabtâ* + [[Lexicon/ܠ-\|ܠ-]] *li-* + [[Lexicon/ܐܕܘܢܝ\|ܐܕܘܢܝ]] + [[Lexicon/ܐܝܠܗܐ\|ܐܝܠܗܐ]] + [[Lexicon/-ܟܐ\|-ܟܐ]] |
+| לֹא־תַעֲשֶׂה כָל־מְלָאכָה 'you shall not do any work' | لَا تَصْنَعْ عَمَلًا مَّا | ܠܳܐ ܬܶܥܒܶܕ ܟܽܠ ܥܒܳܕ | [[Lexicon/ܠܐ\|ܠܐ]] + [[Lexicon/ܦܥܠ\|ܦܥܠ]] non-past 2m *tapʿal* + [[Lexicon/ܟܘܠ\|ܟܘܠ]] + [[Lexicon/ܥܒܕܐ 2\|ܥܒܕܐ 2]] *ʿabdâ* |
+| אַתָּה וּבִנְךָ־וּבִתֶּךָ 'you, your son, your daughter' | أَنْتَ وَٱبْنُكَ وَٱبْنَتُكَ | ܐܰܢ̱ܬ. ܘܰܒܪܳܟ. ܘܒܰܪܬܳܟ | [[Lexicon/ܐܢܬܐ\|ܐܢܬܐ]] *antâ*, [[Lexicon/ܒܝܢܐ\|ܒܝܢܐ]] *bênâ* + *-kâ* = *bênkâ*, [[Lexicon/ܒܝܢܬܐ\|ܒܝܢܬܐ]] + *-kâ* = *bênatkâ* |
+| וְעַבְדְּךָ וַאֲמָתֶךָ 'your slave, your maidservant' | وَعَبْدُكَ وَأَمَتُكَ | ܘܥܰܒܕܳܟ. ܘܰܐܡܬܳܟ | [[Lexicon/ܥܒܕܐ\|ܥܒܕܐ]] *ʿabdâ* + *-kâ* = *ʿabdâkâ*; [[Lexicon/ܐܡܬܐ 2\|ܐܡܬܐ 2]] *ʾamtâ* + *-kâ* |
+| וּבְהֶמְתֶּךָ 'your cattle' | وَبَهِيمَتُكَ | ܘܰܒܥܺܝܪܳܟ | [[Lexicon/ܒܗܝܡܐ\|ܒܗܝܡܐ]] *bahîmâ* + *-kâ* = *bahîmâkâ* |
+| וְגֵרְךָ אֲשֶׁר בִּשְׁעָרֶיךָ 'your sojourner who is in your gates' | وَنَزِيلُكَ ٱلَّذِي دَاخِلَ أَبْوَابِكَ | ܘܬܰܘܬܳܒܳܐ ܕܰܒܩܽܘܖ̈ܝܳܟ | [[Lexicon/ܓܝܪܐ\|ܓܝܪܐ]] *gêrâ* + *-kâ* + [[Lexicon/ܠܝܕ\|ܠܝܕ]] + [[Lexicon/ܝܫ\|ܝܫ]] *yiš* + [[Lexicon/ܦ\|ܦ]] *pi-* + [[Lexicon/ܒܐܒܐ\|ܒܐܒܐ]] plural construct *bâbî* + *-kâ* = *bâbîkâ* |
+
+#### Exodus 20:11
+
+כִּי שֵׁשֶׁת־יָמִים עָשָׂה יְהוָה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ אֶת־הַיָּם וְאֶת־כָּל־אֲשֶׁר־בָּם וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי עַל־כֵּן בֵּרַךְ יְהוָה אֶת־יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ
+
+*For in six days the LORD made the heavens and the earth, the sea, and all that is in them, and rested on the seventh day; therefore the LORD blessed the Sabbath day and sanctified it.*
+
+**Middle Semitic:** ܥܠܐܢ ܣܝܫܬܐ ܝܘܡܝܢ ܦܥܠ ܐܕܘܢܝ ܗܠ ܣܡܝܡ ܘܗܠ ܐܪܨܐ، ܗܠ ܒܚܪܐ، ܘܟܘܠ ܠܝܕ ܝܫ ܦܗܘܡ; ܘܢܘܚ ܦܗܠ ܝܘܡܐ ܗܠ ܣܒܝܥܐ، ܥܠ-ܗܙܐ ܒܝܪܟ ܐܕܘܢܝ ܗܠ ܝܘܡܐ ܕܠ ܗܠ ܫܒܬܐ، ܘܩܝܕܣܗܘ
+
+*ʿalʾan sêšatâ yômîn paʿal adônî hal samîm wa-hal arṣâ, hal baḥrâ, wa-kôl lîd yiš pihûm; wa-nûaḥ pi-hal yômâ hal savîʿâ. ʿal-hazâ bîrrak adônî hal yômâ dal hal šabtâ, wa-qîddas-hû*
+
+**Aramaic (Syriac Peshitta):** ܡܶܛܽܠ ܕܠܶܫܬܳܐ ܝܰܘܡܺܝ̈ܢ ܥܒܰܕ ܡܳܪܝܳܐ ܫܡܰܝ̈ܳܐ ܘܰܐܪܥܳܐ. ܘܝܰܡ̈ܡܶܐ ܘܟܽܠ ܕܺܐܝܬ ܒܗܽܘܢ. ܘܶܐܬܬܢܺܝܚ ܒܝܰܘܡܳܐ ܫܒܺܝܥܳܝܳܐ. ܡܶܛܽܠ ܗܳܢܳܐ ܒܰܪܶܟ ܐܰ‌ܠܳܗܳܐ ܠܝܰܘܡܳܐ ܫܰܒܬܳܐ ܘܩܰܕܫܶܗ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
+
+**Arabic (Smith–Van Dyck):** لِأَنَّ فِي سِتَّةِ أَيَّامٍ صَنَعَ ٱلرَّبُّ ٱلسَّمَاءَ وَٱلْأَرْضَ وَٱلْبَحْرَ وَكُلَّ مَا فِيهَا، وَٱسْتَرَاحَ فِي ٱلْيَوْمِ ٱلسَّابِعِ. لِذَلِكَ بَارَكَ ٱلرَّبُّ يَوْمَ ٱلسَّبْتِ وَقَدَّسَهُ ([getBible](https://api.getbible.net/v2/arabicsv/2/20.json))
+
+*sêšatâ yômîn* "six days" as at [[Tanakh#Exodus 20:9]]; *paʿal* "made" (G past of paʿal); *hal samîm wa-hal arṣâ, hal baḥrâ* — heavens, earth, sea all existing ([[Tanakh#Genesis 1:1]], [[Tanakh#Genesis 1:28]]); *wa-kôl lîd yiš pihûm* "and all that is in them", the bare *lîd* for "that which" with the existence particle and the fused *pi-hûm* (as [[Tanakh#Exodus 20:4]]). "Rested" is *nûaḥ*, the new [[Lexicon/ܢܘܚ|ܢܘܚ]] on ܢ-ܘ-ܚ — the Northwest rest root (Hebrew נוּחַ, Syriac ܢܚ, the Peshitta's own); Arabic's ٱسْتَرَاحَ rests on a different root, left aside to keep ܪܘܚܐ *rûḥâ* "spirit" clear. *pi-hal yômâ hal savîʿâ* "on the seventh day", the new ordinal. *ʿal-hazâ* "therefore" is *ʿal* + hazâ, the Van Dyke's لِذَلِكَ construction rather than a new word. *bîrrak* "blessed" (D of the existing ܒܪܟ, [[Tanakh#Genesis 1:28]]); *wa-qîddas-hû* "and he sanctified it" (D past of qadîs with the suffix). Verses 8–11 complete the Sabbath command.
+
+| Hebrew | Arabic | Aramaic | Middle Semitic |
+| --- | --- | --- | --- |
+| כִּי שֵׁשֶׁת־יָמִים 'for six days' | لِأَنَّ فِي سِتَّةِ أَيَّامٍ | ܡܶܛܽܠ ܕܠܶܫܬܳܐ ܝܰܘܡܺܝ̈ܢ | [[Lexicon/ܥܠܐܢ\|ܥܠܐܢ]] *ʿalʾan* + [[Lexicon/ܣܝܫܐ\|ܣܝܫܐ]] masc. *sêšatâ* + [[Lexicon/ܝܘܡܐ\|ܝܘܡܐ]] pl. *yômîn* |
+| עָשָׂה יְהוָה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ 'the LORD made the heavens and the earth' | صَنَعَ ٱلرَّبُّ ٱلسَّمَاءَ وَٱلْأَرْضَ | ܥܒܰܕ ܡܳܪܝܳܐ ܫܡܰܝ̈ܳܐ ܘܰܐܪܥܳܐ | [[Lexicon/ܦܥܠ\|ܦܥܠ]] G past 3m *paʿal* + [[Lexicon/ܐܕܘܢܝ\|ܐܕܘܢܝ]] + *hal* + [[Lexicon/ܣܡܝ\|ܣܡܝ]] pl. *samîm* + *wa-* + *hal* + [[Lexicon/ܐܪܨܐ\|ܐܪܨܐ]] |
+| אֶת־הַיָּם וְאֶת־כָּל־אֲשֶׁר־בָּם 'the sea and all that is in them' | وَٱلْبَحْرَ وَكُلَّ مَا فِيهَا | ܘܝܰܡ̈ܡܶܐ ܘܟܽܠ ܕܺܐܝܬ ܒܗܽܘܢ | *wa-hal* + [[Lexicon/ܒܚܪܐ\|ܒܚܪܐ]] *baḥrâ* + *wa-kôl* + [[Lexicon/ܠܝܕ\|ܠܝܕ]] + [[Lexicon/ܝܫ\|ܝܫ]] *yiš* + [[Lexicon/ܦܗܘܡ\|ܦܗܘܡ]] *pihûm* |
+| וַיָּנַח בַּיּוֹם הַשְּׁבִיעִי 'and he rested on the seventh day' | وَٱسْتَرَاحَ فِي ٱلْيَوْمِ ٱلسَّابِعِ | ܘܶܐܬܬܢܺܝܚ ܒܝܰܘܡܳܐ ܫܒܺܝܥܳܝܳܐ | [[Lexicon/ܘ\|ܘ]] *wa-* + [[Lexicon/ܢܘܚ\|ܢܘܚ]] *nûaḥ* + [[Lexicon/ܦ\|ܦ]] *pi-* + *hal* + [[Lexicon/ܝܘܡܐ\|ܝܘܡܐ]] + *hal* + [[Lexicon/ܣܒܝܥܐ\|ܣܒܝܥܐ]] *savîʿâ* |
+| עַל־כֵּן בֵּרַךְ יְהוָה 'therefore the LORD blessed' | لِذَلِكَ بَارَكَ ٱلرَّبُّ | ܡܶܛܽܠ ܗܳܢܳܐ ܒܰܪܶܟ | *ʿal-hazâ* + [[Lexicon/ܒܪܟ\|ܒܪܟ]] D past 3m *bîrrak* + [[Lexicon/ܐܕܘܢܝ\|ܐܕܘܢܝ]] |
+| אֶת־יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ 'the Sabbath day, and sanctified it' | يَوْمَ ٱلسَّبْتِ وَقَدَّسَهُ | ܠܝܰܘܡܳܐ ܫܰܒܬܳܐ ܘܩܰܕܫܶܗ | *hal* + [[Lexicon/ܝܘܡܐ\|ܝܘܡܐ]] + [[Lexicon/ܕܠ\|ܕܠ]] + *hal* + [[Lexicon/ܫܒܬܐ\|ܫܒܬܐ]]; *wa-* + [[Lexicon/ܩܕܝܣ\|ܩܕܝܣ]] D past 3m *qîddas* + [[Lexicon/-ܗܘ\|-ܗܘ]] *-hû* |
+
+#### Exodus 20:12 (draft)
+
+כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ לְמַעַן יַאֲרִכוּן יָמֶיךָ עַל הָאֲדָמָה אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָךְ
+
+*Honor your father and your mother, so that your days may be long on the land that the LORD your God gives you.*
+
+**Middle Semitic draft:** ? ܐܒܟܐ ܘܐܡܬܟܐ، ܠܐܢ ?-ܘܢ ܝܘܡܝܟܐ ܥܠ ܗܠ ܐܪܨܐ، ܠܝܕ ܝܘܗܒ ܐܕܘܢܝ ܐܝܠܗܟܐ ܠܟܐ
+
+*?kabbəd! abkâ wa-immatkâ, li-ʾan ya-?(lengthen)-ûn yômîkâ ʿal hal arṣâ, lîd yawhab adônî êlahkâ likâ*
+
+**Aramaic (Syriac Peshitta):** ܝܰܩܰܪ ܠܰܐܒܽܘܟ ܘܠܶܐܡܳܟ. ܕܢܶܣܓܽܘܢ ܝܰܘ̈ܡܰܝܟ ܒܰܐܪܥܳܐ. ܕܡܳܪܝܳܐ ܐܰܠܳܗܳܟ ܝܳܗܶܒ ܠܳܟ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
+
+**Arabic (Smith–Van Dyck):** أَكْرِمْ أَبَاكَ وَأُمَّكَ لِكَيْ تَطُولَ أَيَّامُكَ عَلَى ٱلْأَرْضِ ٱلَّتِي يُعْطِيكَ إِيَّاهَا ٱلرَّبُّ إِلَٰهُكَ ([getBible](https://api.getbible.net/v2/arabicsv/2/20.json))
+
+Filled: *abkâ* "your father" and *immatkâ* "your mother" are the existing kinship forms (ܐܒܐ and ܐܡܐ keep their construct stems before suffixes); "so that" is *li-ʾan*, the complementizer with *li-* (the purpose reading noted in [[Lexicon/ܥܠܐܢ|ܥܠܐܢ]]'s entry); *yômîkâ* "your days"; *ʿal hal arṣâ* per the ground ruling; *yawhab* "gives" (plain non-past as present, [[Lexicon/ܘܗܒ|ܘܗܒ]]); *likâ*; the relative *lîd*.
+
+Blanks: **? "honor"** — k-b-d has Hebrew כָּבַד and Syriac ܟܒܕ "be heavy, honored" (Arabic's كَبِد is "liver", a different sense — a 2-branch root). D imperative *kabbəd!* **? "lengthen"** — the existing adjective is ܛܘܠܐ *ṭûlâ* "long"; the Hebrew's lengthen-verb would be a new causative on ṭ-w-l (*yašṭəlûn*), or the clause rephrases with the adjective ("so that your days are long").
+
+| Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
+| --- | --- | --- | --- |
+| כַּבֵּד 'honor!' | أَكْرِمْ | ܝܰܩܰܪ | ? *kabbəd* (D imperative, k-b-d) |
+| אֶת־אָבִיךָ וְאֶת־אִמֶּךָ 'your father and your mother' | أَبَاكَ وَأُمَّكَ | ܠܰܐܒܽܘܟ ܘܠܶܐܡܳܟ | [[Lexicon/ܐܒܐ\|ܐܒܐ]] *abkâ*; [[Lexicon/ܐܡܐ\|ܐܡܐ]] *immatkâ* |
+| לְמַעַן 'so that' | لِكَيْ | ܕܢܶܣܓܽܘܢ | [[Lexicon/ܠ-\|ܠ-]] *li-* + [[Lexicon/ܐܢ\|ܐܢ]] *ʾan* = *li-ʾan* |
+| יַאֲרִכוּן יָמֶיךָ 'he may lengthen your days' | تَطُولَ أَيَّامُكَ | ܕܢܶܣܓܽܘܢ ܝܰܘ̈ܡܰܝܟ | ? *lengthen* (C of ṭ-w-l) + [[Lexicon/ܝܘܡܐ\|ܝܘܡܐ]] pl. + [[Lexicon/-ܟܐ\|-ܟܐ]] = *yômîkâ* |
+| עַל הָאֲדָמָה 'on the land' | عَلَى ٱلْأَرْضِ | ܒܰܐܪܥܳܐ | [[Lexicon/ܥܠ-\|ܥܠ-]] *ʿal* + [[Lexicon/ܗܠ\|ܗܠ]] + [[Lexicon/ܐܪܨܐ\|ܐܪܨܐ]] |
+| אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָךְ 'that the LORD your God gives you' | ٱلَّتِي يُعْطِيكَ ٱلرَّبُّ إِلَٰهُكَ | ܕܡܳܪܝܳܐ ܐܰܠܳܗܳܟ ܝܳܗܶܒ ܠܳܟ | [[Lexicon/ܠܝܕ\|ܠܝܕ]] + [[Lexicon/ܐܕܘܢܝ\|ܐܕܘܢܝ]] + [[Lexicon/ܘ\|ܘ]] + [[Lexicon/ܗܒ\|ܗܒ]] non-past 3m *yawhab* + [[Lexicon/ܠܟܐ\|ܠܟܐ]] *likâ* |
+
+#### Exodus 20:13 (draft)
+
+לֹא תִרְצָח
+
+*You shall not murder.*
+
+**Middle Semitic draft:** ܠܐ ?
+
+*lâ ?tirṣaḥ / lâ tarqal*
+
+**Aramaic (Syriac Peshitta):** ܠܳܐ ܬܶܩܛܽܘܠ
+
+**Arabic (Smith–Van Dyck):** لَا تَقْتُلْ
+
+One blank, but a famous one: Hebrew רָצַח *rāṣaḥ* is murder-specific, while the existing MS verb [[Lexicon/ܩܛܠ|ܩܛܠ]] *qaṭal* is the plain "kill" (the Swadesh word, and the Arabic Bible's لَا تَقْتُلْ). Candidates: (a) coin *tirṣaḥ* on r-ṣ-ח (Hebrew-only — Syriac and Arabic have no murder-specific cognate); (b) keep *lâ tarqal* "you shall not kill" — the traditional English reading, one word for the whole verse. The Peshitta too uses its plain "kill" (ܩܛܠ).
+
+| Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
+| --- | --- | --- | --- |
+| לֹא תִרְצָח 'you shall not murder' | لَا تَقْتُلْ 'do not kill' | ܠܳܐ ܬܶܩܛܽܘܠ | [[Lexicon/ܠܐ\|ܠܐ]] + ? *tirṣaḥ* (r-ṣ-ח) or *tarqal* ([[Lexicon/ܩܛܠ\|ܩܛܠ]]) |
+
+#### Exodus 20:14 (draft)
+
+לֹא תִנְאָף
+
+*You shall not commit adultery.*
+
+**Middle Semitic draft:** ܠܐ ?
+
+*lâ ?taznê / lâ tanaʾf*
+
+**Aramaic (Syriac Peshitta):** ܠܳܐ ܬܓܽܘܪ
+
+**Arabic (Smith–Van Dyck):** لَا تَزْنِ
+
+One blank: Hebrew נָאַף *nāʾaf* (n-ʾ-f) has no living cognate — Arabic زَنِيَ *zaniya* and Syriac ܙܢܐ are z-n-y (with Biblical Hebrew's own זָנָה "whore" the same family). Candidates: (a) *taznê* on z-n-y (the Arabic Bible's word, 2-3 branches); (b) *tanaʾf* on Hebrew-only n-ʾ-f.
+
+| Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
+| --- | --- | --- | --- |
+| לֹא תִנְאָף 'you shall not commit adultery' | لَا تَزْنِ | ܠܳܐ ܬܓܽܘܪ | [[Lexicon/ܠܐ\|ܠܐ]] + ? *taznê* (z-n-y) or *tanaʾf* (n-ʾ-f) |
+
+#### Exodus 20:15 (draft)
+
+לֹא תִגְנֹב
+
+*You shall not steal.*
+
+**Middle Semitic draft:** ܠܐ ?
+
+*lâ ?tagnəb*
+
+**Aramaic (Syriac Peshitta):** ܠܳܐ ܬܶܓܢܽܘܒ
+
+**Arabic (Smith–Van Dyck):** لَا تَسْرِقْ
+
+One blank: g-n-b is Hebrew גָּנַב + Syriac ܓܢܒ "steal" (2 branches); Arabic's سَرَقَ *saraqa* is a different root (and MS ܕܒܒ *dəbab* is "creep", not steal). Candidate: *tagnəb* on g-n-b.
+
+| Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
+| --- | --- | --- | --- |
+| לֹא תִגְנֹב 'you shall not steal' | لَا تَسْرِقْ | ܠܳܐ ܬܶܓܢܽܘܒ | [[Lexicon/ܠܐ\|ܠܐ]] + ? *tagnəb* (g-n-b) |
+
+#### Exodus 20:16 (draft)
+
+לֹא־תַעֲנֶה בְרֵעֲךָ עֵד שָׁקֶר
+
+*You shall not bear false witness against your neighbor.*
+
+**Middle Semitic draft:** ܠܐ ?-ܬ ܥܠ ܩܪܝܒܐܟܐ ? ?
+
+*lâ ?taʿnê ʿal qarîbâkâ ?šâhədâ ?šeqərâ*
+
+**Aramaic (Syriac Peshitta):** ܠܳܐ ܬܶܣܗܰܕ ܥܰܠ ܚܰܒܪܳܟ ܣܳܗܕܽܘܬܳܐ ܕܰܓܳܠܬܳܐ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
+
+**Arabic (Smith–Van Dyck):** لَا تَشْهَدْ عَلَى قَرِيبِكَ شَهَادَةَ زُورٍ ([getBible](https://api.getbible.net/v2/arabicsv/2/20.json))
+
+Filled: *ʿal qarîbâkâ* "against your neighbor" (the existing substantive, as at [[Tanakh#Leviticus 19:18]]).
+
+Blanks: **? "answer/testify"** — ʿ-n-h is Hebrew עָנָה + Syriac ܥܢܐ "answer" (2 branches; Arabic's أَجَابَ is a different root). **? "witness"** — the noun of the existing verb [[Lexicon/ܫܗܕ|ܫܗܕ]] *šahad* "testify" (*šâhədâ*, as the Peshitta's ܣܳܗܕܽܘܬܳܐ and the Van Dyke's شَهَادَة are both this root). **? "false, lie"** — š-q-r is Hebrew שֶׁקֶר + Syriac ܫܩܪ "lie" (2 branches); the Peshitta's ܕܰܓܳܠܬܳܐ is d-g-l, the Van Dyke's زُور is ẓ-w-r (both different). "False witness" is then *šâhədâ dal šeqərâ* (the genitive), as the Arabic's شَهَادَة زُور.
+
+| Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
+| --- | --- | --- | --- |
+| לֹא־תַעֲנֶה 'you shall not answer, testify' | لَا تَشْهَدْ | ܠܳܐ ܬܶܣܗܰܕ | [[Lexicon/ܠܐ\|ܠܐ]] + ? *taʿnê* (ʿ-n-h) |
+| בְרֵעֲךָ 'against your neighbor' | عَلَى قَرِيبِكَ | ܥܰܠ ܚܰܒܪܳܟ | [[Lexicon/ܥܠ-\|ܥܠ-]] *ʿal* + [[Lexicon/ܩܪܝܒܐ\|ܩܪܝܒܐ]] *qarîbâ* + [[Lexicon/-ܟܐ\|-ܟܐ]] = *qarîbâkâ* |
+| עֵד שָׁקֶר 'false witness' | شَهَادَةَ زُورٍ | ܣܳܗܕܽܘܬܳܐ ܕܰܓܳܠܬܳܐ | ? *šâhədâ* (of [[Lexicon/ܫܗܕ\|ܫܗܕ]]) + [[Lexicon/ܕܠ\|ܕܠ]] + ? *šeqərâ* (š-q-r) |
+
+#### Exodus 20:17 (draft)
+
+לֹא תַחְמֹד בֵּית רֵעֶךָ לֹא־תַחְמֹד אֵשֶׁת רֵעֶךָ וְעַבְדּוֹ וַאֲמָתוֹ וְשׁוֹרוֹ וַחֲמֹרוֹ וְכֹל אֲשֶׁר לְרֵעֶךָ
+
+*You shall not covet your neighbor's house; you shall not covet your neighbor's wife, his slave, his maidservant, his ox, his donkey, or anything that is your neighbor's.*
+
+**Middle Semitic draft:** ܠܐ ܬܚܡܕ ܒܝܬܐ ܕܠ ܩܪܝܒܐܟܐ; ܠܐ ܬܚܡܕ ܒܥܠܬܐ ܕܠ ܩܪܝܒܐܟܐ، ܘܥܒܕܗܘ ܘܐܡܬܗܘ، ܘ?ܗܘ ܘܚܡܘܪܗܘ، ܘܟܘܠ ܠܝܕ ܝܫ ܠܩܪܝܒܐܟܐ
+
+*lâ taḥmad bêtâ dal qarîbâkâ; lâ taḥmad baʿaltâ dal qarîbâkâ, wa-ʿabdâhû wa-ʾamtâhû, wa-?tawrâhû wa-ḥmûrâhû, wa-kôl lîd yiš li-qarîbâkâ*
+
+**Aramaic (Syriac Peshitta):** ܠܳܐ ܬܶܪܰܓ ܒܰܝܬܶܗ ܕܚܰܒܪܳܟ. ܠܳܐ ܬܶܪܰܓ ܐܰܢ̱ܬܬܶܗ ܕܚܰܒܪܳܟ. ܘܥܰܒܕܶܗ. ܘܰܐܡܬܶܗ. ܘܬܰܘܪܶܗ. ܘܰܚܡܳܪܶܗ. ܘܟܽܠ ܡܶܕܶܡ ܕܺܐܝܬ ܠܚܰܒܪܳܟ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
+
+**Arabic (Smith–Van Dyck):** لَا تَشْتَهِ بَيْتَ قَرِيبِكَ. لَا تَشْتَهِ ٱمْرَأَةَ قَرِيبِكَ، وَلَا عَبْدَهُ، وَلَا أَمَتَهُ، وَلَا ثَوْرَهُ، وَلَا حِمَارَهُ، وَلَا شَيْئًا مِمَّا لِقَرِيبِكَ ([getBible](https://api.getbible.net/v2/arabicsv/2/20.json))
+
+Filled: *lâ taḥmad* — the existing ܚܡܕ *ḥəmad* "to desire, to covet" (note the Van Dyke uses its own اِشْتَهَى instead); *bêtâ* "house"; *baʿaltâ* "wife" (the existing ܒܥܠܬܐ); *wa-ʿabdâhû wa-ʾamtâhû* "his slave and his maidservant" ([[Tanakh#Exodus 20:10]] words with the suffix); *wa-ḥmûrâhû* "his donkey" (the existing ܚܡܘܪܐ *ḥmûrâ*); *wa-kôl lîd yiš li-qarîbâkâ* "and all that is your neighbor's", the *li-* possession reading.
+
+One blank: **? "his ox"** — Hebrew שׁוֹר, Syriac ܬܘܪܐ *tawrā*, Arabic ثَوْر *thawr* are one word (PS \*ṯawr-); the chart spelling is the question — PS \*ṯ → ܫ per the consonant chart (like PS \*ś), which would give \*šawrâ, against the Syriac-style ܬܘܪܐ *tawrâ*.
+
+| Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
+| --- | --- | --- | --- |
+| לֹא תַחְמֹד 'you shall not covet' | لَا تَشْتَهِ | ܠܳܐ ܬܶܪܰܓ | [[Lexicon/ܠܐ\|ܠܐ]] + [[Lexicon/ܚܡܕ\|ܚܡܕ]] non-past 2m *taḥmad* |
+| בֵּית רֵעֶךָ 'your neighbor's house' | بَيْتَ قَرِيبِكَ | ܒܰܝܬܶܗ ܕܚܰܒܪܳܟ | [[Lexicon/ܒܝܬܐ\|ܒܝܬܐ]] *bêtâ* + [[Lexicon/ܕܠ\|ܕܠ]] + *qarîbâkâ* |
+| אֵשֶׁת רֵעֶךָ 'your neighbor's wife' | ٱمْرَأَةَ قَرِيبِكَ | ܐܰܢ̱ܬܬܶܗ ܕܚܰܒܪܳܟ | [[Lexicon/ܒܥܠܬܐ\|ܒܥܠܬܐ]] *baʿaltâ* + *dal qarîbâkâ* |
+| וְעַבְדּוֹ וַאֲמָתוֹ 'his slave and his maidservant' | وَلَا عَبْدَهُ، وَلَا أَمَتَهُ | ܘܥܰܒܕܶܗ. ܘܰܐܡܬܶܗ | *wa-ʿabdâhû*; *wa-ʾamtâhû* ([[Lexicon/ܐܡܬܐ 2\|ܐܡܬܐ 2]] + [[Lexicon/-ܗܘ\|-ܗܘ]]) |
+| וְשׁוֹרוֹ 'his ox' | وَلَا ثَوْرَهُ | ܘܬܰܘܪܶܗ | ? *tawrâ* (t-w-r / chart *šawrâ*) + *-hû* |
+| וַחֲמֹרוֹ 'his donkey' | وَلَا حِمَارَهُ | ܘܰܚܡܳܪܶܗ | [[Lexicon/ܚܡܘܪܐ\|ܚܡܘܪܐ]] *ḥmûrâ* + *-hû* = *ḥmûrâhû* |
+| וְכֹל אֲשֶׁר לְרֵעֶךָ 'or anything that is your neighbor's' | وَلَا شَيْئًا مِمَّا لِقَرِيبِكَ | ܘܟܽܠ ܡܶܕܶܡ ܕܺܐܝܬ ܠܚܰܒܪܳܟ | [[Lexicon/ܟܘܠ\|ܟܘܠ]] *kôl* + [[Lexicon/ܠܝܕ\|ܠܝܕ]] + [[Lexicon/ܝܫ\|ܝܫ]] *yiš* + [[Lexicon/ܠ-\|ܠ-]] *li-* + *qarîbâkâ* |
+
+## Vayikra
 
 ### Leviticus 19:18
 

@@ -734,3 +734,32 @@ Append-only. Never edit past entries.
 - "Bear the name" kept literally with existing wôbal; the Peshitta's "swear" and Van Dyke's "utter" replacements noted.
 - Housekeeping: new root pages must use the Syriac aleph ܐ (U+0710) in the page name, not the latin ʾ — the generator strips the Root row's dashes and breaks on a latin letter (fixed during this session: renamed ܫ-ܡ-ʾ→ܫ-ܡ-ܐ, ܙ-ܟ-ʾ→ܙ-ܟ-ܐ).
 - Open: 20:8–17.
+
+
+## 2026-11-29 — Exodus 20:8 (remember the Sabbath day)
+- Added Exodus 20:8 to Tanakh.md; drafted first with one `?`, user approved, finalized. Verse: *zəkar! hal yômâ dal hal šabtâ, li-laqîddas-hû*.
+- Coined: ܫܒܬܐ *šabtâ* "Sabbath" + root page ܫ-ܒ-ܬ — unanimous root (Hebrew שַׁבָּת, Qur'anic Arabic ٱلسَّبْت, Syriac ܫܒܬܐ), feminine per Hebrew + Syriac.
+- No other coinage: *zəkar!* is the existing zakər imperative (Van Dyke اُذْكُرْ the same root), *yômâ* exists, *li-laqîddas-hû* is the D infinitive of qadîs with li- + suffix (Q 20:14 construction).
+- Open: 20:9–11 (six days you shall work… the Sabbath day…, needs "do work", "seventh", maybe more).
+
+
+## 2026-11-29 — Exodus 20:9 (six days) + the labor-word ruling
+- Added Exodus 20:9 to Tanakh.md (draft-first: one `?`, discussed, finalized). Verse: *sêšatâ yômîn taʿbad, wa-tapʿal kôl ʿabdâkâ*. sêšatâ is the numeral's masculine-noun form (chiastic agreement, yômîn masc); verb and noun both on ʿ-b-d.
+- **User ruling — the labor-word allocation (durable):** ʿ-b-d = general work (new ܥܒܕܐ 2 *ʿabdâ* "work", the Peshitta's ܥܒܳܕܳܐ model, homograph 2 of "slave"); ʿ-m-l = toil (gloss tightened "to toil, to labor"; entry Notes carry the ruling); m-l-ʾ-k = "send" + "angel" (angels as sent ones — the work sense of מְלָאכָה NOT taken; root reserved, not coined); p-l-ḥ = agricultural labor (reserved, not coined). Recorded in the ܥܡܠ entry Notes and here.
+- Open: 20:10–11 (the Sabbath day itself — "seventh" ordinal will need the `?` treatment; only šalîšâ/ravîʿâ exist).
+
+
+## 2026-11-29 — Exodus 20:10–11 (the Sabbath day; five rulings)
+- Added both verses to Tanakh.md (draft-first: both drafted with `?`s, then the user ruled on all five in one pass). 20:10: *wa-hal yômâ hal savîʿâ huwâ šabtâ li-adônî êlahkâ: lâ tapʿal kôl ʿabdâ — antâ, wa-bênkâ wa-bênatkâ, wa-ʿabdâkâ wa-ʾamtâkâ, wa-bahîmâkâ, wa-gêrâkâ lîd yiš pi-bâbîkâ*. 20:11: *ʿalʾan sêšatâ yômîn paʿal adônî hal samîm wa-hal arṣâ, hal baḥrâ, wa-kôl lîd yiš pihûm; wa-nûaḥ pi-hal yômâ hal savîʿâ. ʿal-hazâ bîrrak adônî hal yômâ dal hal šabtâ, wa-qîddas-hû*. Verses 8–11 complete the Sabbath command.
+- Rulings: (1) ܣܒܝܥܐ *savîʿâ* "seventh", ordinal on the existing ܣܒܥܐ *sabʿâ* in the qatîl pattern (model entry ܫܠܝܫܐ); the draft's "šavîʿâ" was corrected to the numeral's ܣ spelling. (2) ܐܡܬܐ 2 *ʾamtâ* "maidservant" on ʾ-m-t, homograph 2 of ʾummatâ (user: livable). (3) ܓܝܪܐ *gêrâ* "sojourner" on g-y-r, with the requested Arabic hint: جَار jār "neighbor" is the wāw-middle byform (ج-ו-ר). (4) ܒܐܒܐ *bâbâ* "gate" on b-a-b — the user's ruling on cross-language traction (Arabic باب everyday + Syriac ܒܐܒܐ attested) against Hebrew שער / Syriac ܬܪܥܐ; the Syriac "father/papa" homograph noted. (5) ܢܘܚ *nûaḥ* "rest" on ܢ-ܘ-ܚ (generator: G/D/Dp), the Northwest root; Arabic ر-ו-ח deliberately avoided to keep ܪܘܚܐ "spirit" clear.
+- Constructions noted, no coinage: ʿal-hazâ "therefore", the huwâ linker, wa-qîddas-hû with the suffix.
+- Tooling note: the link-check regex must exclude ] in its character class — an earlier checker silently mis-validated self-named links.
+- Open: 20:12 (honor father and mother — most kinship words exist), then 20:13–15.
+
+
+## 2026-11-29 — Exodus 20:12–17 drafted; Tanakh headings restructured
+- Restructured Tanakh.md headings per the user: ## Shemot now holds chapter sections — ### Exodus 3 (#### 3:14) and ### Exodus 20 (#### 20:1 through #### 20:17). No content changed.
+- Drafted 20:12–17 on the page (draft-first workflow), all as "(draft)" with `?` marks; sources quoted from the earlier full-chapter fetches (Peshitta + Van Dyke verified then). Missing-vocab discussion deferred to the user per request.
+- The blanks: 20:12 — ?kabbəd "honor" (k-b-d), ?lengthen (C of ṭ-w-l, or rephrase with existing ܛܘܠܐ "long"); li-ʾan "so that" filled as a construction. 20:13 — ?tirṣaḥ "murder" (r-ṣ-ח, Hebrew-only) vs existing tarqal "kill". 20:14 — ?taznê (z-n-y) vs ?tanaʾf (n-ʾ-f). 20:15 — ?tagnəb (g-n-b, 2 branches). 20:16 — ?taʿnê "testify" (ʿ-n-h), ?šâhədâ "witness" (noun of existing šahad), ?šeqərâ "false" (š-q-r). 20:17 — ?tawrâ "ox" (t-w-r; chart would give šawrâ from PS *ṯ — flagged).
+- Filled without coinage: abkâ/immatkâ (kinship suffixed forms exist), ḥəmad "covet" exists, baʿaltâ "wife" exists, ḥmûrâ "donkey" exists, bêtâ/qarîbâ/qaṭal/wahab/likâ all exist.
+- Tooling: the link-check regex needs `[^\]|\\]` — a class written as `[^|\\]` silently fails to exclude ']'.
