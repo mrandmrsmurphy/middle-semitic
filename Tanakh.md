@@ -665,25 +665,25 @@ The new [[Lexicon/ܙܢܝ|ܙܢܝ]] *zanê* — the user's choice of z-n-y: Arabic
 | --- | --- | --- | --- |
 | לֹא תִנְאָף 'you shall not commit adultery' | لَا تَزْنِ | ܠܳܐ ܬܓܽܘܪ | [[Lexicon/ܠܐ\|ܠܐ]] + [[Lexicon/ܙܢܝ\|ܙܢܝ]] non-past 2m *taznê* |
 
-#### Exodus 20:15 (draft)
+#### Exodus 20:15
 
 לֹא תִגְנֹב
 
 *You shall not steal.*
 
-**Middle Semitic draft:** ܠܐ ?
+**Middle Semitic:** ܠܐ ܬܣܪܩ
 
-*lâ ?tagnəb*
+*lâ tasraq*
 
 **Aramaic (Syriac Peshitta):** ܠܳܐ ܬܶܓܢܽܘܒ
 
 **Arabic (Smith–Van Dyck):** لَا تَسْرِقْ
 
-One blank: g-n-b is Hebrew גָּנַב + Syriac ܓܢܒ "steal" (2 branches); Arabic's سَرَقَ *saraqa* is a different root (and MS ܕܒܒ *dəbab* is "creep", not steal). Candidate: *tagnəb* on g-n-b.
+The new [[Lexicon/ܣܪܩ|ܣܪܩ]] *sarəq* — the user's ruling: Arabic سَرَقَ is the steal word across the Arabics (the Van Dyke's لَا تَسْرِقْ), MS spelling its س with ܣ. g-n-b (Hebrew גָּנַב + Syriac ܓܢܒ) had the branch count but lost the race. *lâ tasraq* "you shall not steal", the plain non-past.
 
 | Hebrew | Arabic | Aramaic | Middle Semitic |
 | --- | --- | --- | --- |
-| לֹא תִגְנֹב 'you shall not steal' | لَا تَسْرِقْ | ܠܳܐ ܬܶܓܢܽܘܒ | [[Lexicon/ܠܐ\|ܠܐ]] + ? *tagnəb* (g-n-b) |
+| לֹא תִגְנֹב 'you shall not steal' | لَا تَسْرِقْ | ܠܳܐ ܬܶܓܢܽܘܒ | [[Lexicon/ܠܐ\|ܠܐ]] + [[Lexicon/ܣܪܩ\|ܣܪܩ]] non-past 2m *tasraq* |
 
 #### Exodus 20:16 (draft)
 

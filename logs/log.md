@@ -781,3 +781,7 @@ Append-only. Never edit past entries.
 
 ## 2026-11-29 — Exodus 20:14 (adultery = z-n-y)
 - User ruled z-n-y over Hebrew-only n-ʾ-f. Coined ܙܢܝ *zanê* (generator, G only, derived stems open) on new root ܙ-ܢ-ܝ: Arabic زَنِىَ (the Van Dyke's word) + Syriac ܙܢܐ; Hebrew's זָנָה noted as the heh-final same root. Verse: *lâ taznê*.
+
+
+## 2026-11-29 — Exodus 20:15 (steal = s-r-q, the user's upset)
+- User ruled Arabic سَرَقَ over the branch-count winner g-n-b: "Š-R-Q wins the steal race." Coined ܣܪܩ *sarəq* (generator, G/Gp; the entry notes the ruling and MS's ܣ for the Arabic س). Verse: *lâ tasraq*.
