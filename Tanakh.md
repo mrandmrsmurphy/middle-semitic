@@ -604,9 +604,9 @@ The noun sentence takes the linker *huwâ* (as the Shema, [[Tanakh#Deuteronomy 6
 
 *Honor your father and your mother, so that your days may be long on the land that the LORD your God gives you.*
 
-**Middle Semitic draft:** ? ܐܒܟܐ ܘܐܡܬܟܐ، ܠܐܢ ?-ܘܢ ܝܘܡܝܟܐ ܥܠ ܗܠ ܐܪܨܐ، ܠܝܕ ܝܘܗܒ ܐܕܘܢܝ ܐܝܠܗܟܐ ܠܟܐ
+**Middle Semitic draft:** ܘܝܩܪ! ܐܒܟܐ ܘܐܡܬܟܐ، ܠܐܢ ?-ܘܢ ܝܘܡܝܟܐ ܥܠ ܗܠ ܐܪܨܐ، ܠܝܕ ܝܘܗܒ ܐܕܘܢܝ ܐܝܠܗܟܐ ܠܟܐ
 
-*?kabbəd! abkâ wa-immatkâ, li-ʾan ya-?(lengthen)-ûn yômîkâ ʿal hal arṣâ, lîd yawhab adônî êlahkâ likâ*
+*wîqqar! abkâ wa-immatkâ, li-ʾan ya-?(lengthen)-ûn yômîkâ ʿal hal arṣâ, lîd yawhab adônî êlahkâ likâ*
 
 **Aramaic (Syriac Peshitta):** ܝܰܩܰܪ ܠܰܐܒܽܘܟ ܘܠܶܐܡܳܟ. ܕܢܶܣܓܽܘܢ ܝܰܘ̈ܡܰܝܟ ܒܰܐܪܥܳܐ. ܕܡܳܪܝܳܐ ܐܰܠܳܗܳܟ ܝܳܗܶܒ ܠܳܟ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
 
@@ -614,16 +614,16 @@ The noun sentence takes the linker *huwâ* (as the Shema, [[Tanakh#Deuteronomy 6
 
 Filled: *abkâ* "your father" and *immatkâ* "your mother" are the existing kinship forms (ܐܒܐ and ܐܡܐ keep their construct stems before suffixes); "so that" is *li-ʾan*, the complementizer with *li-* (the purpose reading noted in [[Lexicon/ܥܠܐܢ|ܥܠܐܢ]]'s entry); *yômîkâ* "your days"; *ʿal hal arṣâ* per the ground ruling; *yawhab* "gives" (plain non-past as present, [[Lexicon/ܘܗܒ|ܘܗܒ]]); *likâ*; the relative *lîd*.
 
-Blanks: **? "honor"** — k-b-d has Hebrew כָּבַד and Syriac ܟܒܕ "be heavy, honored" (Arabic's كَبِد is "liver", a different sense — a 2-branch root). D imperative *kabbəd!* **? "lengthen"** — the existing adjective is ܛܘܠܐ *ṭûlâ* "long"; the Hebrew's lengthen-verb would be a new causative on ṭ-w-l (*yašṭəlûn*), or the clause rephrases with the adjective ("so that your days are long").
+"Honor" is the new [[Lexicon/ܘܩܪ|ܘܩܪ]] — the user's ruling for w-q-r over k-b-d: Hebrew יָקָר "precious", Syriac ܝܰܩܰܪ "honor" (the Peshitta's word here), Arabic وَقَّرَ "revere" are one root, while k-b-d's Arabic cognate means only "liver". The D imperative is *wîqqar!*. One blank remains: **? "lengthen"** — a new causative on ṭ-w-l (*yašṭəlûn*), or the clause rephrased with the existing ܛܘܠܐ *ṭûlâ* "long" ("so that your days are long").
 
 | Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
 | --- | --- | --- | --- |
-| כַּבֵּד 'honor!' | أَكْرِمْ | ܝܰܩܰܪ | ? *kabbəd* (D imperative, k-b-d) |
+| כַּבֵּד 'honor!' | أَكْرِمْ | ܝܰܩܰܪ | [[Lexicon/ܘܩܪ\|ܘܩܪ]] D imperative *wîqqar* |
 | אֶת־אָבִיךָ וְאֶת־אִמֶּךָ 'your father and your mother' | أَبَاكَ وَأُمَّكَ | ܠܰܐܒܽܘܟ ܘܠܶܐܡܳܟ | [[Lexicon/ܐܒܐ\|ܐܒܐ]] *abkâ*; [[Lexicon/ܐܡܐ\|ܐܡܐ]] *immatkâ* |
 | לְמַעַן 'so that' | لِكَيْ | ܕܢܶܣܓܽܘܢ | [[Lexicon/ܠ-\|ܠ-]] *li-* + [[Lexicon/ܐܢ\|ܐܢ]] *ʾan* = *li-ʾan* |
 | יַאֲרִכוּן יָמֶיךָ 'he may lengthen your days' | تَطُولَ أَيَّامُكَ | ܕܢܶܣܓܽܘܢ ܝܰܘ̈ܡܰܝܟ | ? *lengthen* (C of ṭ-w-l) + [[Lexicon/ܝܘܡܐ\|ܝܘܡܐ]] pl. + [[Lexicon/-ܟܐ\|-ܟܐ]] = *yômîkâ* |
 | עַל הָאֲדָמָה 'on the land' | عَلَى ٱلْأَرْضِ | ܒܰܐܪܥܳܐ | [[Lexicon/ܥܠ-\|ܥܠ-]] *ʿal* + [[Lexicon/ܗܠ\|ܗܠ]] + [[Lexicon/ܐܪܨܐ\|ܐܪܨܐ]] |
-| אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָךְ 'that the LORD your God gives you' | ٱلَّتِي يُعْطِيكَ ٱلرَّبُّ إِلَٰهُكَ | ܕܡܳܪܝܳܐ ܐܰܠܳܗܳܟ ܝܳܗܶܒ ܠܳܟ | [[Lexicon/ܠܝܕ\|ܠܝܕ]] + [[Lexicon/ܐܕܘܢܝ\|ܐܕܘܢܝ]] + [[Lexicon/ܘ\|ܘ]] + [[Lexicon/ܗܒ\|ܗܒ]] non-past 3m *yawhab* + [[Lexicon/ܠܟܐ\|ܠܟܐ]] *likâ* |
+| אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָךְ 'that the LORD your God gives you' | ٱلَّتِي يُعْطِيكَ ٱلرَّبُّ إِلَٰهُكَ | ܕܡܳܪܝܳܐ ܐܰܠܳܗܳܟ ܝܳܗܶܒ ܠܳܟ | [[Lexicon/ܠܝܕ\|ܠܝܕ]] + [[Lexicon/ܐܕܘܢܝ\|ܐܕܘܢܝ]] + [[Lexicon/ܘ\|ܘ]] + [[Lexicon/ܘܗܒ\|ܗܒ]] non-past 3m *yawhab* + [[Lexicon/ܠܟܐ\|ܠܟܐ]] *likâ* |
 
 #### Exodus 20:13 (draft)
 

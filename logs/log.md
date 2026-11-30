@@ -763,3 +763,8 @@ Append-only. Never edit past entries.
 - The blanks: 20:12 — ?kabbəd "honor" (k-b-d), ?lengthen (C of ṭ-w-l, or rephrase with existing ܛܘܠܐ "long"); li-ʾan "so that" filled as a construction. 20:13 — ?tirṣaḥ "murder" (r-ṣ-ח, Hebrew-only) vs existing tarqal "kill". 20:14 — ?taznê (z-n-y) vs ?tanaʾf (n-ʾ-f). 20:15 — ?tagnəb (g-n-b, 2 branches). 20:16 — ?taʿnê "testify" (ʿ-n-h), ?šâhədâ "witness" (noun of existing šahad), ?šeqərâ "false" (š-q-r). 20:17 — ?tawrâ "ox" (t-w-r; chart would give šawrâ from PS *ṯ — flagged).
 - Filled without coinage: abkâ/immatkâ (kinship suffixed forms exist), ḥəmad "covet" exists, baʿaltâ "wife" exists, ḥmûrâ "donkey" exists, bêtâ/qarîbâ/qaṭal/wahab/likâ all exist.
 - Tooling: the link-check regex needs `[^\]|\\]` — a class written as `[^|\\]` silently fails to exclude ']'.
+
+
+## 2026-11-29 — Exodus 20:12 "honor" = w-q-r
+- User ruled w-q-r over k-b-d for "honor": "turning 'liver' into a verb is far worse than making יָקָר transitive." Coined ܘܩܪ *wəqar* (generator: G "to be precious", D "to honor, revere" + Dp, others absent pending OK) on new root page ܘ-ܩ-ܪ; the entry carries the reasoning, the Peshitta parallel (ܝܰܩܰܪ at 20:12), the Arabic وَقَّرَ byform, and a future noun *yaqrâ* "honor".
+- 20:12 draft updated: *wîqqar!* fills the honor blank; one `?` remains (lengthen, C of ṭ-w-l vs rephrasing with existing ܛܘܠܐ "long"); the section stays "(draft)".
