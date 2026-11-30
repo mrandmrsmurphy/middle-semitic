@@ -785,3 +785,17 @@ Append-only. Never edit past entries.
 
 ## 2026-11-29 — Exodus 20:15 (steal = s-r-q, the user's upset)
 - User ruled Arabic سَرَقَ over the branch-count winner g-n-b: "Š-R-Q wins the steal race." Coined ܣܪܩ *sarəq* (generator, G/Gp; the entry notes the ruling and MS's ܣ for the Arabic س). Verse: *lâ tasraq*.
+
+
+## 2026-11-29 — Exodus 20:16 (false witness restructured)
+- User rulings: (3) "false" = k-z-b over š-q-r (coined ܟܙܒ *kazab* "lie", generator G/D/Dp — Arabic كَذَبَ + Hebrew כָּזַב, ذ → ܙ per the chart); (2) "witness" = noun of the existing root (coined ܫܗܕܐ *šâhədâ* "witness, testimony" on ܫ-ܗ-ܕ); (1) restructure instead of coining "answer": MS says "do not lie a-witness against your neighbor" — *lâ takazab šâhədâ ʿal qarîbâkâ*. No ʿ-n-h coinage.
+- Note: kazab's file was written with a ṭ/b glitch (ܟܙܛ) and renamed to ܟܙܒ; internal title fixed.
+
+
+## 2026-11-29 — Exodus 20:16 corrected (kazab is intransitive)
+- User caught that *lâ takazab šâhədâ* used a direct object on a verb entered as intransitive — against the no-ambitransitive ruling. Fixed to *lâ takazab ki-šâhədâ ʿal qarîbâkâ* "do not lie as a witness against your neighbor" (ki- role phrase; the sources' cognate accusative كَذَبَ كَذِبَةً would have wanted the abstract *kazbâ*, not a noun of another root). Entry Notes and verse updated.
+
+
+## 2026-11-29 — Exodus 20:17 (the ox) — THE DECALOGUE IS COMPLETE
+- User ruled on the ox spelling: the chart is deterministic, *ṯ → ܫ (as *ṯalāṯ- "three" → ܫܠܫ already shows); no debate. Coined ܫܘܪܐ *šûrâ* "ox" on new root ܫ-ܘ-ܪ, on the ܛܘܪܐ *ṭûrâ* pattern (first-vowel *a* unwritten). Verse: *lâ taḥmad bêtâ dal qarîbâkâ; lâ taḥmad baʿaltâ dal qarîbâkâ, wa-ʿabdâhû wa-ʾamtâhû, wa-šûrâhû wa-ḥmûrâhû, wa-kôl lîd yiš li-qarîbâkâ*.
+- **Exodus 20:1–17 is now complete on Tanakh.md** (17 sections under ### Exodus 20), with 20:16's ki- correction in place. - Also fixed: the 20:17 commentary had glitched ܫܠܬ for ܫܠܫ; corrected.

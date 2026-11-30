@@ -685,47 +685,43 @@ The new [[Lexicon/ܣܪܩ|ܣܪܩ]] *sarəq* — the user's ruling: Arabic سَر�
 | --- | --- | --- | --- |
 | לֹא תִגְנֹב 'you shall not steal' | لَا تَسْرِقْ | ܠܳܐ ܬܶܓܢܽܘܒ | [[Lexicon/ܠܐ\|ܠܐ]] + [[Lexicon/ܣܪܩ\|ܣܪܩ]] non-past 2m *tasraq* |
 
-#### Exodus 20:16 (draft)
+#### Exodus 20:16
 
 לֹא־תַעֲנֶה בְרֵעֲךָ עֵד שָׁקֶר
 
 *You shall not bear false witness against your neighbor.*
 
-**Middle Semitic draft:** ܠܐ ?-ܬ ܥܠ ܩܪܝܒܐܟܐ ? ?
+**Middle Semitic:** ܠܐ ܬܟܙܒ ܟܫܗܕܐ ܥܠ ܩܪܝܒܐܟܐ
 
-*lâ ?taʿnê ʿal qarîbâkâ ?šâhədâ ?šeqərâ*
+*lâ takazab ki-šâhədâ ʿal qarîbâkâ*
 
 **Aramaic (Syriac Peshitta):** ܠܳܐ ܬܶܣܗܰܕ ܥܰܠ ܚܰܒܪܳܟ ܣܳܗܕܽܘܬܳܐ ܕܰܓܳܠܬܳܐ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
 
 **Arabic (Smith–Van Dyck):** لَا تَشْهَدْ عَلَى قَرِيبِكَ شَهَادَةَ زُورٍ ([getBible](https://api.getbible.net/v2/arabicsv/2/20.json))
 
-Filled: *ʿal qarîbâkâ* "against your neighbor" (the existing substantive, as at [[Tanakh#Leviticus 19:18]]).
-
-Blanks: **? "answer/testify"** — ʿ-n-h is Hebrew עָנָה + Syriac ܥܢܐ "answer" (2 branches; Arabic's أَجَابَ is a different root). **? "witness"** — the noun of the existing verb [[Lexicon/ܫܗܕ|ܫܗܕ]] *šahad* "testify" (*šâhədâ*, as the Peshitta's ܣܳܗܕܽܘܬܳܐ and the Van Dyke's شَهَادَة are both this root). **? "false, lie"** — š-q-r is Hebrew שֶׁקֶר + Syriac ܫܩܪ "lie" (2 branches); the Peshitta's ܕܰܓܳܠܬܳܐ is d-g-l, the Van Dyke's زُور is ẓ-w-r (both different). "False witness" is then *šâhədâ dal šeqərâ* (the genitive), as the Arabic's شَهَادَة زُور.
+The commandment is restructured by the user's ruling: MS says "do not lie a-witness against your neighbor" rather than translating the Hebrew's "answer/testify" — so no verb for "answer" was coined, and the existing substantive [[Lexicon/ܩܪܝܒܐ|ܩܪܝܒܐ]] *qarîbâkâ* "your neighbor" carries "against your near-man" with ܥܠ-. The lie verb is the new [[Lexicon/ܟܙܒ|ܟܙܒ]] *kazab* — the user's choice of k-z-b over š-q-r: Arabic كَذَبَ (the pan-Arabic and Qur'anic lie word) with Hebrew כָּזַב "lie" (Psalm 78:36) the same root once Arabic ذ → MS ܙ. The role is the new [[Lexicon/ܫܗܕܐ|ܫܗܕܐ]] *šâhədâ* "witness, testimony" with *ki-* — *kazab* is intransitive, and "lie as a witness" needs the preposition (the user's correction of a bare object, which would have made the verb ambitransitive); the sources' cognate accusative (Arabic كَذَبَ كَذِبَةً "lie a lie") would have wanted the abstract, not a noun of another root — the noun of the existing verb ܫܗܕ *šahad* "testify", as Arabic شَهَادَة (the Van Dyke's شَهَادَةَ زُورٍ) and the Peshitta's ܣܳܗܕܽܘܬܳܐ are the nouns of the same verb.
 
 | Hebrew | Arabic | Aramaic | Middle Semitic |
 | --- | --- | --- | --- |
-| לֹא־תַעֲנֶה 'you shall not answer, testify' | لَا تَشْهَدْ | ܠܳܐ ܬܶܣܗܰܕ | [[Lexicon/ܠܐ\|ܠܐ]] + ? *taʿnê* (ʿ-n-h) |
+| לֹא־תַעֲנֶה 'you shall not answer, testify' | لَا تَشْهَدْ | ܠܳܐ ܬܶܣܗܰܕ | [[Lexicon/ܠܐ\|ܠܐ]] + [[Lexicon/ܟܙܒ\|ܟܙܒ]] non-past 2m *takazab* (restructured: "lie" for Hebrew "answer") |
 | בְרֵעֲךָ 'against your neighbor' | عَلَى قَرِيبِكَ | ܥܰܠ ܚܰܒܪܳܟ | [[Lexicon/ܥܠ-\|ܥܠ-]] *ʿal* + [[Lexicon/ܩܪܝܒܐ\|ܩܪܝܒܐ]] *qarîbâ* + [[Lexicon/-ܟܐ\|-ܟܐ]] = *qarîbâkâ* |
-| עֵד שָׁקֶר 'false witness' | شَهَادَةَ زُورٍ | ܣܳܗܕܽܘܬܳܐ ܕܰܓܳܠܬܳܐ | ? *šâhədâ* (of [[Lexicon/ܫܗܕ\|ܫܗܕ]]) + [[Lexicon/ܕܠ\|ܕܠ]] + ? *šeqərâ* (š-q-r) |
+| עֵד שָׁקֶר 'false witness' | شَهَادَةَ زُورٍ | ܣܳܗܕܽܘܬܳܐ ܕܰܓܳܠܬܳܐ | [[Lexicon/ܟ\|ܟ]] *ki-* + [[Lexicon/ܫܗܕܐ\|ܫܗܕܐ]] *šâhədâ* |
 
-#### Exodus 20:17 (draft)
+#### Exodus 20:17
 
 לֹא תַחְמֹד בֵּית רֵעֶךָ לֹא־תַחְמֹד אֵשֶׁת רֵעֶךָ וְעַבְדּוֹ וַאֲמָתוֹ וְשׁוֹרוֹ וַחֲמֹרוֹ וְכֹל אֲשֶׁר לְרֵעֶךָ
 
 *You shall not covet your neighbor's house; you shall not covet your neighbor's wife, his slave, his maidservant, his ox, his donkey, or anything that is your neighbor's.*
 
-**Middle Semitic draft:** ܠܐ ܬܚܡܕ ܒܝܬܐ ܕܠ ܩܪܝܒܐܟܐ; ܠܐ ܬܚܡܕ ܒܥܠܬܐ ܕܠ ܩܪܝܒܐܟܐ، ܘܥܒܕܗܘ ܘܐܡܬܗܘ، ܘ?ܗܘ ܘܚܡܘܪܗܘ، ܘܟܘܠ ܠܝܕ ܝܫ ܠܩܪܝܒܐܟܐ
+**Middle Semitic:** ܠܐ ܬܚܡܕ ܒܝܬܐ ܕܠ ܩܪܝܒܐܟܐ; ܠܐ ܬܚܡܕ ܒܥܠܬܐ ܕܠ ܩܪܝܒܐܟܐ، ܘܥܒܕܗܘ ܘܐܡܬܗܘ، ܘܫܘܪܗܘ ܘܚܡܘܪܗܘ، ܘܟܘܠ ܠܝܕ ܝܫ ܠܩܪܝܒܐܟܐ
 
-*lâ taḥmad bêtâ dal qarîbâkâ; lâ taḥmad baʿaltâ dal qarîbâkâ, wa-ʿabdâhû wa-ʾamtâhû, wa-?tawrâhû wa-ḥmûrâhû, wa-kôl lîd yiš li-qarîbâkâ*
+*lâ taḥmad bêtâ dal qarîbâkâ; lâ taḥmad baʿaltâ dal qarîbâkâ, wa-ʿabdâhû wa-ʾamtâhû, wa-šûrâhû wa-ḥmûrâhû, wa-kôl lîd yiš li-qarîbâkâ*
 
 **Aramaic (Syriac Peshitta):** ܠܳܐ ܬܶܪܰܓ ܒܰܝܬܶܗ ܕܚܰܒܪܳܟ. ܠܳܐ ܬܶܪܰܓ ܐܰܢ̱ܬܬܶܗ ܕܚܰܒܪܳܟ. ܘܥܰܒܕܶܗ. ܘܰܐܡܬܶܗ. ܘܬܰܘܪܶܗ. ܘܰܚܡܳܪܶܗ. ܘܟܽܠ ܡܶܕܶܡ ܕܺܐܝܬ ܠܚܰܒܪܳܟ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
 
 **Arabic (Smith–Van Dyck):** لَا تَشْتَهِ بَيْتَ قَرِيبِكَ. لَا تَشْتَهِ ٱمْرَأَةَ قَرِيبِكَ، وَلَا عَبْدَهُ، وَلَا أَمَتَهُ، وَلَا ثَوْرَهُ، وَلَا حِمَارَهُ، وَلَا شَيْئًا مِمَّا لِقَرِيبِكَ ([getBible](https://api.getbible.net/v2/arabicsv/2/20.json))
 
-Filled: *lâ taḥmad* — the existing ܚܡܕ *ḥəmad* "to desire, to covet" (note the Van Dyke uses its own اِشْتَهَى instead); *bêtâ* "house"; *baʿaltâ* "wife" (the existing ܒܥܠܬܐ); *wa-ʿabdâhû wa-ʾamtâhû* "his slave and his maidservant" ([[Tanakh#Exodus 20:10]] words with the suffix); *wa-ḥmûrâhû* "his donkey" (the existing ܚܡܘܪܐ *ḥmûrâ*); *wa-kôl lîd yiš li-qarîbâkâ* "and all that is your neighbor's", the *li-* possession reading.
-
-One blank: **? "his ox"** — Hebrew שׁוֹר, Syriac ܬܘܪܐ *tawrā*, Arabic ثَوْر *thawr* are one word (PS \*ṯawr-); the chart spelling is the question — PS \*ṯ → ܫ per the consonant chart (like PS \*ś), which would give \*šawrâ, against the Syriac-style ܬܘܪܐ *tawrâ*.
+*lâ taḥmad* — the existing ܚܡܕ *ḥəmad* "to desire, to covet" (the Van Dyke uses its own اِشْتَهَى instead); *bêtâ* "house"; *baʿaltâ* "wife" (the existing ܒܥܠܬܐ); *wa-ʿabdâhû wa-ʾamtâhû* "his slave and his maidservant" ([[Tanakh#Exodus 20:10]] words with the suffix); *wa-ḥmûrâhû* "his donkey" (the existing ܚܡܘܪܐ *ḥmûrâ*); *wa-kôl lîd yiš li-qarîbâkâ* "and all that is your neighbor's", the *li-* possession reading. "His ox" is *wa-šûrâhû*, the new [[Lexicon/ܫܘܪܐ|ܫܘܪܐ]] *šûrâ* on PS \*ṯawr- — by the consonant chart *ṯ → ܫ (the user's point: the chart is deterministic, as *ṯalāṯ- "three" → ܫܠܫ already shows), on the ܛܘܪܐ *ṭûrâ* pattern. With 20:17 the Decalogue is complete.
 
 | Hebrew | Arabic | Aramaic | Middle Semitic |
 | --- | --- | --- | --- |
@@ -733,7 +729,7 @@ One blank: **? "his ox"** — Hebrew שׁוֹר, Syriac ܬܘܪܐ *tawrā*, Arabi
 | בֵּית רֵעֶךָ 'your neighbor's house' | بَيْتَ قَرِيبِكَ | ܒܰܝܬܶܗ ܕܚܰܒܪܳܟ | [[Lexicon/ܒܝܬܐ\|ܒܝܬܐ]] *bêtâ* + [[Lexicon/ܕܠ\|ܕܠ]] + *qarîbâkâ* |
 | אֵשֶׁת רֵעֶךָ 'your neighbor's wife' | ٱمْرَأَةَ قَرِيبِكَ | ܐܰܢ̱ܬܬܶܗ ܕܚܰܒܪܳܟ | [[Lexicon/ܒܥܠܬܐ\|ܒܥܠܬܐ]] *baʿaltâ* + *dal qarîbâkâ* |
 | וְעַבְדּוֹ וַאֲמָתוֹ 'his slave and his maidservant' | وَلَا عَبْدَهُ، وَلَا أَمَتَهُ | ܘܥܰܒܕܶܗ. ܘܰܐܡܬܶܗ | *wa-ʿabdâhû*; *wa-ʾamtâhû* ([[Lexicon/ܐܡܬܐ 2\|ܐܡܬܐ 2]] + [[Lexicon/-ܗܘ\|-ܗܘ]]) |
-| וְשׁוֹרוֹ 'his ox' | وَلَا ثَوْرَهُ | ܘܬܰܘܪܶܗ | ? *tawrâ* (t-w-r / chart *šawrâ*) + *-hû* |
+| וְשׁוֹרוֹ 'his ox' | وَلَا ثَوْرَهُ | ܘܬܰܘܪܶܗ | [[Lexicon/ܫܘܪܐ\|ܫܘܪܐ]] *šûrâ* + [[Lexicon/-ܗܘ\|-ܗܘ]] *-hû* = *šûrâhû* |
 | וַחֲמֹרוֹ 'his donkey' | وَلَا حِمَارَهُ | ܘܰܚܡܳܪܶܗ | [[Lexicon/ܚܡܘܪܐ\|ܚܡܘܪܐ]] *ḥmûrâ* + *-hû* = *ḥmûrâhû* |
 | וְכֹל אֲשֶׁר לְרֵעֶךָ 'or anything that is your neighbor's' | وَلَا شَيْئًا مِمَّا لِقَرِيبِكَ | ܘܟܽܠ ܡܶܕܶܡ ܕܺܐܝܬ ܠܚܰܒܪܳܟ | [[Lexicon/ܟܘܠ\|ܟܘܠ]] *kôl* + [[Lexicon/ܠܝܕ\|ܠܝܕ]] + [[Lexicon/ܝܫ\|ܝܫ]] *yiš* + [[Lexicon/ܠ-\|ܠ-]] *li-* + *qarîbâkâ* |
 
