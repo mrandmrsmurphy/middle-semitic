@@ -598,15 +598,15 @@ The noun sentence takes the linker *huwâ* (as the Shema, [[Tanakh#Deuteronomy 6
 | עַל־כֵּן בֵּרַךְ יְהוָה 'therefore the LORD blessed' | لِذَلِكَ بَارَكَ ٱلرَّبُّ | ܡܶܛܽܠ ܗܳܢܳܐ ܒܰܪܶܟ | *ʿal-hazâ* + [[Lexicon/ܒܪܟ\|ܒܪܟ]] D past 3m *bîrrak* + [[Lexicon/ܐܕܘܢܝ\|ܐܕܘܢܝ]] |
 | אֶת־יוֹם הַשַּׁבָּת וַיְקַדְּשֵׁהוּ 'the Sabbath day, and sanctified it' | يَوْمَ ٱلسَّبْتِ وَقَدَّسَهُ | ܠܝܰܘܡܳܐ ܫܰܒܬܳܐ ܘܩܰܕܫܶܗ | *hal* + [[Lexicon/ܝܘܡܐ\|ܝܘܡܐ]] + [[Lexicon/ܕܠ\|ܕܠ]] + *hal* + [[Lexicon/ܫܒܬܐ\|ܫܒܬܐ]]; *wa-* + [[Lexicon/ܩܕܝܣ\|ܩܕܝܣ]] D past 3m *qîddas* + [[Lexicon/-ܗܘ\|-ܗܘ]] *-hû* |
 
-#### Exodus 20:12 (draft)
+#### Exodus 20:12
 
 כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ לְמַעַן יַאֲרִכוּן יָמֶיךָ עַל הָאֲדָמָה אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָךְ
 
 *Honor your father and your mother, so that your days may be long on the land that the LORD your God gives you.*
 
-**Middle Semitic draft:** ܘܝܩܪ! ܐܒܟܐ ܘܐܡܬܟܐ، ܠܐܢ ?-ܘܢ ܝܘܡܝܟܐ ܥܠ ܗܠ ܐܪܨܐ، ܠܝܕ ܝܘܗܒ ܐܕܘܢܝ ܐܝܠܗܟܐ ܠܟܐ
+**Middle Semitic:** ܘܝܩܪ! ܐܒܟܐ ܘܐܡܬܟܐ، ܠܐܢ ܝܫܛܘܠܘܢ ܝܘܡܝܟܐ ܥܠ ܗܠ ܐܪܨܐ، ܠܝܕ ܝܘܗܒ ܐܕܘܢܝ ܐܝܠܗܟܐ ܠܟܐ
 
-*wîqqar! abkâ wa-immatkâ, li-ʾan ya-?(lengthen)-ûn yômîkâ ʿal hal arṣâ, lîd yawhab adônî êlahkâ likâ*
+*wîqqar! abkâ wa-immatkâ, li-ʾan yašaṭwalûn yômîkâ ʿal hal arṣâ, lîd yawhab adônî êlahkâ likâ*
 
 **Aramaic (Syriac Peshitta):** ܝܰܩܰܪ ܠܰܐܒܽܘܟ ܘܠܶܐܡܳܟ. ܕܢܶܣܓܽܘܢ ܝܰܘ̈ܡܰܝܟ ܒܰܐܪܥܳܐ. ܕܡܳܪܝܳܐ ܐܰܠܳܗܳܟ ܝܳܗܶܒ ܠܳܟ ([peshitta.eu](https://www.peshitta.eu/ot/exodus/20.html), vowel points removed)
 
@@ -614,56 +614,56 @@ The noun sentence takes the linker *huwâ* (as the Shema, [[Tanakh#Deuteronomy 6
 
 Filled: *abkâ* "your father" and *immatkâ* "your mother" are the existing kinship forms (ܐܒܐ and ܐܡܐ keep their construct stems before suffixes); "so that" is *li-ʾan*, the complementizer with *li-* (the purpose reading noted in [[Lexicon/ܥܠܐܢ|ܥܠܐܢ]]'s entry); *yômîkâ* "your days"; *ʿal hal arṣâ* per the ground ruling; *yawhab* "gives" (plain non-past as present, [[Lexicon/ܘܗܒ|ܘܗܒ]]); *likâ*; the relative *lîd*.
 
-"Honor" is the new [[Lexicon/ܘܩܪ|ܘܩܪ]] — the user's ruling for w-q-r over k-b-d: Hebrew יָקָר "precious", Syriac ܝܰܩܰܪ "honor" (the Peshitta's word here), Arabic وَقَّرَ "revere" are one root, while k-b-d's Arabic cognate means only "liver". The D imperative is *wîqqar!*. One blank remains: **? "lengthen"** — a new causative on ṭ-w-l (*yašṭəlûn*), or the clause rephrased with the existing ܛܘܠܐ *ṭûlâ* "long" ("so that your days are long").
+"Honor" is the new [[Lexicon/ܘܩܪ|ܘܩܪ]] — the user's ruling for w-q-r over k-b-d: Hebrew יָקָר "precious", Syriac ܝܰܩܰܪ "honor" (the Peshitta's word here), Arabic وَقَّرَ "revere" are one root, while k-b-d's Arabic cognate means only "liver". The D imperative is *wîqqar!*. "So that" is *li-ʾan*, the complementizer with *li-* (the purpose reading noted in [[Lexicon/ܥܠܐܢ|ܥܠܐܢ]]'s entry). "They may lengthen" is *yašaṭwalûn*, the 3pl non-past of the new [[Lexicon/ܛܘܠ 2|ܛܘܠ 2]] — the user's ruling took the C stem of the "long" root (Arabic طَالَ *ṭāla* is the same verb) over a Hebrew-only coin on ʾ-r-k. *yômîkâ* "your days", *ʿal hal arṣâ* per the ground ruling, *yawhab* "gives" (plain non-past as present), *likâ*, and the relative *lîd* all follow precedents. With 20:12 the first commandment with a promise is complete.
 
-| Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
+| Hebrew | Arabic | Aramaic | Middle Semitic |
 | --- | --- | --- | --- |
 | כַּבֵּד 'honor!' | أَكْرِمْ | ܝܰܩܰܪ | [[Lexicon/ܘܩܪ\|ܘܩܪ]] D imperative *wîqqar* |
 | אֶת־אָבִיךָ וְאֶת־אִמֶּךָ 'your father and your mother' | أَبَاكَ وَأُمَّكَ | ܠܰܐܒܽܘܟ ܘܠܶܐܡܳܟ | [[Lexicon/ܐܒܐ\|ܐܒܐ]] *abkâ*; [[Lexicon/ܐܡܐ\|ܐܡܐ]] *immatkâ* |
 | לְמַעַן 'so that' | لِكَيْ | ܕܢܶܣܓܽܘܢ | [[Lexicon/ܠ-\|ܠ-]] *li-* + [[Lexicon/ܐܢ\|ܐܢ]] *ʾan* = *li-ʾan* |
-| יַאֲרִכוּן יָמֶיךָ 'he may lengthen your days' | تَطُولَ أَيَّامُكَ | ܕܢܶܣܓܽܘܢ ܝܰܘ̈ܡܰܝܟ | ? *lengthen* (C of ṭ-w-l) + [[Lexicon/ܝܘܡܐ\|ܝܘܡܐ]] pl. + [[Lexicon/-ܟܐ\|-ܟܐ]] = *yômîkâ* |
+| יַאֲרִכוּן יָמֶיךָ 'he may lengthen your days' | تَطُولَ أَيَّامُكَ | ܕܢܶܣܓܽܘܢ ܝܰܘ̈ܡܰܝܟ | [[Lexicon/ܛܘܠ 2\|ܛܘܠ 2]] C non-past 3pl *yašaṭwalûn* + [[Lexicon/ܝܘܡܐ\|ܝܘܡܐ]] pl. + [[Lexicon/-ܟܐ\|-ܟܐ]] = *yômîkâ* |
 | עַל הָאֲדָמָה 'on the land' | عَلَى ٱلْأَرْضِ | ܒܰܐܪܥܳܐ | [[Lexicon/ܥܠ-\|ܥܠ-]] *ʿal* + [[Lexicon/ܗܠ\|ܗܠ]] + [[Lexicon/ܐܪܨܐ\|ܐܪܨܐ]] |
 | אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָךְ 'that the LORD your God gives you' | ٱلَّتِي يُعْطِيكَ ٱلرَّبُّ إِلَٰهُكَ | ܕܡܳܪܝܳܐ ܐܰܠܳܗܳܟ ܝܳܗܶܒ ܠܳܟ | [[Lexicon/ܠܝܕ\|ܠܝܕ]] + [[Lexicon/ܐܕܘܢܝ\|ܐܕܘܢܝ]] + [[Lexicon/ܘ\|ܘ]] + [[Lexicon/ܘܗܒ\|ܗܒ]] non-past 3m *yawhab* + [[Lexicon/ܠܟܐ\|ܠܟܐ]] *likâ* |
 
-#### Exodus 20:13 (draft)
+#### Exodus 20:13
 
 לֹא תִרְצָח
 
 *You shall not murder.*
 
-**Middle Semitic draft:** ܠܐ ?
+**Middle Semitic:** ܠܐ ܬܩܛܠ
 
-*lâ ?tirṣaḥ / lâ tarqal*
+*lâ tarqal*
 
 **Aramaic (Syriac Peshitta):** ܠܳܐ ܬܶܩܛܽܘܠ
 
 **Arabic (Smith–Van Dyck):** لَا تَقْتُلْ
 
-One blank, but a famous one: Hebrew רָצַח *rāṣaḥ* is murder-specific, while the existing MS verb [[Lexicon/ܩܛܠ|ܩܛܠ]] *qaṭal* is the plain "kill" (the Swadesh word, and the Arabic Bible's لَا تَقْتُلْ). Candidates: (a) coin *tirṣaḥ* on r-ṣ-ח (Hebrew-only — Syriac and Arabic have no murder-specific cognate); (b) keep *lâ tarqal* "you shall not kill" — the traditional English reading, one word for the whole verse. The Peshitta too uses its plain "kill" (ܩܛܠ).
+The user's ruling: the existing [[Lexicon/ܩܛܠ|ܩܛܠ]] *qaṭal* "kill" carries the whole verse — *lâ tarqal*, the prohibition with the plain non-past (as [[Tanakh#Exodus 20:7]] *lâ tôbal*). The Hebrew's murder-specific רָצַח *rāṣaḥ* (no cognate in either other branch) is not separately coined: the Peshitta too uses its plain "kill" (ܠܳܐ ܬܶܩܛܽܘܠ), and the Van Dyke its لَا تَقْتُلْ. The famous kill/murder question is answered the way both ancient versions answer it.
 
-| Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
+| Hebrew | Arabic | Aramaic | Middle Semitic |
 | --- | --- | --- | --- |
-| לֹא תִרְצָח 'you shall not murder' | لَا تَقْتُلْ 'do not kill' | ܠܳܐ ܬܶܩܛܽܘܠ | [[Lexicon/ܠܐ\|ܠܐ]] + ? *tirṣaḥ* (r-ṣ-ח) or *tarqal* ([[Lexicon/ܩܛܠ\|ܩܛܠ]]) |
+| לֹא תִרְצָח 'you shall not murder' | لَا تَقْتُلْ 'do not kill' | ܠܳܐ ܬܶܩܛܽܘܠ | [[Lexicon/ܠܐ\|ܠܐ]] + [[Lexicon/ܩܛܠ\|ܩܛܠ]] non-past 2m *tarqal* |
 
-#### Exodus 20:14 (draft)
+#### Exodus 20:14
 
 לֹא תִנְאָף
 
 *You shall not commit adultery.*
 
-**Middle Semitic draft:** ܠܐ ?
+**Middle Semitic:** ܠܐ ܬܙܢܝ
 
-*lâ ?taznê / lâ tanaʾf*
+*lâ taznê*
 
 **Aramaic (Syriac Peshitta):** ܠܳܐ ܬܓܽܘܪ
 
 **Arabic (Smith–Van Dyck):** لَا تَزْنِ
 
-One blank: Hebrew נָאַף *nāʾaf* (n-ʾ-f) has no living cognate — Arabic زَنِيَ *zaniya* and Syriac ܙܢܐ are z-n-y (with Biblical Hebrew's own זָנָה "whore" the same family). Candidates: (a) *taznê* on z-n-y (the Arabic Bible's word, 2-3 branches); (b) *tanaʾf* on Hebrew-only n-ʾ-f.
+The new [[Lexicon/ܙܢܝ|ܙܢܝ]] *zanê* — the user's choice of z-n-y: Arabic زَنِىَ (the Van Dyke's لَا تَزْنِ) and Syriac ܙܢܐ are this root; Hebrew's own זָנָה is the same root with a final heh. The non-past 2ms is *taznê*, so *lâ taznê* "you shall not commit adultery". Hebrew's n-ʾ-f (נָאַף) was left uncoined — no living cognate.
 
-| Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
+| Hebrew | Arabic | Aramaic | Middle Semitic |
 | --- | --- | --- | --- |
-| לֹא תִנְאָף 'you shall not commit adultery' | لَا تَزْنِ | ܠܳܐ ܬܓܽܘܪ | [[Lexicon/ܠܐ\|ܠܐ]] + ? *taznê* (z-n-y) or *tanaʾf* (n-ʾ-f) |
+| לֹא תִנְאָף 'you shall not commit adultery' | لَا تَزْنِ | ܠܳܐ ܬܓܽܘܪ | [[Lexicon/ܠܐ\|ܠܐ]] + [[Lexicon/ܙܢܝ\|ܙܢܝ]] non-past 2m *taznê* |
 
 #### Exodus 20:15 (draft)
 
@@ -681,7 +681,7 @@ One blank: Hebrew נָאַף *nāʾaf* (n-ʾ-f) has no living cognate — Arabic
 
 One blank: g-n-b is Hebrew גָּנַב + Syriac ܓܢܒ "steal" (2 branches); Arabic's سَرَقَ *saraqa* is a different root (and MS ܕܒܒ *dəbab* is "creep", not steal). Candidate: *tagnəb* on g-n-b.
 
-| Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
+| Hebrew | Arabic | Aramaic | Middle Semitic |
 | --- | --- | --- | --- |
 | לֹא תִגְנֹב 'you shall not steal' | لَا تَسْرِقْ | ܠܳܐ ܬܶܓܢܽܘܒ | [[Lexicon/ܠܐ\|ܠܐ]] + ? *tagnəb* (g-n-b) |
 
@@ -703,7 +703,7 @@ Filled: *ʿal qarîbâkâ* "against your neighbor" (the existing substantive, as
 
 Blanks: **? "answer/testify"** — ʿ-n-h is Hebrew עָנָה + Syriac ܥܢܐ "answer" (2 branches; Arabic's أَجَابَ is a different root). **? "witness"** — the noun of the existing verb [[Lexicon/ܫܗܕ|ܫܗܕ]] *šahad* "testify" (*šâhədâ*, as the Peshitta's ܣܳܗܕܽܘܬܳܐ and the Van Dyke's شَهَادَة are both this root). **? "false, lie"** — š-q-r is Hebrew שֶׁקֶר + Syriac ܫܩܪ "lie" (2 branches); the Peshitta's ܕܰܓܳܠܬܳܐ is d-g-l, the Van Dyke's زُور is ẓ-w-r (both different). "False witness" is then *šâhədâ dal šeqərâ* (the genitive), as the Arabic's شَهَادَة زُور.
 
-| Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
+| Hebrew | Arabic | Aramaic | Middle Semitic |
 | --- | --- | --- | --- |
 | לֹא־תַעֲנֶה 'you shall not answer, testify' | لَا تَشْهَدْ | ܠܳܐ ܬܶܣܗܰܕ | [[Lexicon/ܠܐ\|ܠܐ]] + ? *taʿnê* (ʿ-n-h) |
 | בְרֵעֲךָ 'against your neighbor' | عَلَى قَرِيبِكَ | ܥܰܠ ܚܰܒܪܳܟ | [[Lexicon/ܥܠ-\|ܥܠ-]] *ʿal* + [[Lexicon/ܩܪܝܒܐ\|ܩܪܝܒܐ]] *qarîbâ* + [[Lexicon/-ܟܐ\|-ܟܐ]] = *qarîbâkâ* |
@@ -727,7 +727,7 @@ Filled: *lâ taḥmad* — the existing ܚܡܕ *ḥəmad* "to desire, to covet" 
 
 One blank: **? "his ox"** — Hebrew שׁוֹר, Syriac ܬܘܪܐ *tawrā*, Arabic ثَوْر *thawr* are one word (PS \*ṯawr-); the chart spelling is the question — PS \*ṯ → ܫ per the consonant chart (like PS \*ś), which would give \*šawrâ, against the Syriac-style ܬܘܪܐ *tawrâ*.
 
-| Hebrew | Arabic | Aramaic | Middle Semitic (draft) |
+| Hebrew | Arabic | Aramaic | Middle Semitic |
 | --- | --- | --- | --- |
 | לֹא תַחְמֹד 'you shall not covet' | لَا تَشْتَهِ | ܠܳܐ ܬܶܪܰܓ | [[Lexicon/ܠܐ\|ܠܐ]] + [[Lexicon/ܚܡܕ\|ܚܡܕ]] non-past 2m *taḥmad* |
 | בֵּית רֵעֶךָ 'your neighbor's house' | بَيْتَ قَرِيبِكَ | ܒܰܝܬܶܗ ܕܚܰܒܪܳܟ | [[Lexicon/ܒܝܬܐ\|ܒܝܬܐ]] *bêtâ* + [[Lexicon/ܕܠ\|ܕܠ]] + *qarîbâkâ* |
